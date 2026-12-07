@@ -1,0 +1,108 @@
+C:\Users\user\anaconda3\envs\virtual_sdl\Lib\site-packages\torch\jit\_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+C:\Users\user\anaconda3\envs\virtual_sdl\Lib\site-packages\torch\jit\_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+campaign bounded_restart-random-s100: completed_budget, 40 attempts, 40 accepted, 0.04 s
+campaign bounded_restart-maxvar-s100: completed_budget, 40 attempts, 40 accepted, 6.17 s
+campaign bounded_restart-beacon-s100: completed_budget, 40 attempts, 40 accepted, 6.48 s
+campaign botorch_default-maxvar-s101: completed_budget, 40 attempts, 40 accepted, 4.63 s
+campaign botorch_default-beacon-s101: completed_budget, 40 attempts, 40 accepted, 5.42 s
+campaign botorch_default-maxvar-s102: completed_budget, 40 attempts, 40 accepted, 3.90 s
+campaign botorch_default-beacon-s102: completed_budget, 40 attempts, 40 accepted, 4.90 s
+campaign botorch_default-maxvar-s103: completed_budget, 40 attempts, 40 accepted, 4.40 s
+campaign botorch_default-beacon-s103: completed_budget, 40 attempts, 40 accepted, 4.48 s
+campaign bounded_restart-maxvar-s101: completed_budget, 40 attempts, 40 accepted, 5.33 s
+campaign bounded_restart-beacon-s101: completed_budget, 40 attempts, 40 accepted, 6.06 s
+campaign bounded_restart-maxvar-s102: completed_budget, 40 attempts, 40 accepted, 4.42 s
+campaign bounded_restart-beacon-s102: completed_budget, 40 attempts, 40 accepted, 5.68 s
+campaign bounded_restart-maxvar-s103: completed_budget, 40 attempts, 40 accepted, 4.99 s
+campaign bounded_restart-beacon-s103: completed_budget, 40 attempts, 40 accepted, 5.24 s
+validated 50 of 424 decisions
+validated 100 of 424 decisions
+validated 150 of 424 decisions
+validated 200 of 424 decisions
+validated 250 of 424 decisions
+validated 300 of 424 decisions
+validated 350 of 424 decisions
+validated 400 of 424 decisions
+
+datasets 400
+decisions 424 {'P': 4, 'N': 12, 'S': 48, 'V': 360}
+restart-policy model fits 848
+optimizer runs: initial 848, restarts 854
+restart counts {1: 842, 2: 6}
+restart statuses {'SUCCESS': 854}
+initial-fit retries 0
+fit warnings none
+decision warnings none
+fits improved by restarting (> 1e-6): 6, largest 5.666e-02
+    ('maxvar-A028', 'maxvar', 0, 0.049876038847124216)
+    ('maxvar-A029', 'maxvar', 0, 0.05050261184245497)
+    ('maxvar-A030', 'maxvar', 0, 0.049656036155549366)
+    ('maxvar-A031', 'maxvar', 0, 0.05666175379607763)
+    ('botorch_default-beacon-s102-A038', 'beacon', 0, 3.2773619735859683e-06)
+    ('bounded_restart-beacon-s102-A038', 'beacon', 0, 3.2773619735859683e-06)
+projected gradient median 2.82e-06, max 7.02e-04; above 1e-2: 0
+fit seconds: default 51.20, restart policy 59.88
+
+criterion 1: failures of the restart policy
+    failed decisions 0, restart-policy campaigns not completed none
+criterion 2 (I2): fits failing the local probe 0, largest probe gain 5.078e-07
+criterion 2 (I3): positive control gains {'maxvar-A028': '4.988e-02', 'maxvar-A029': '5.050e-02', 'maxvar-A030': '4.966e-02', 'maxvar-A031': '5.666e-02'}
+default fits failing the local probe, by group: {'P': 4, 'N': 0, 'S': 0, 'V': 2}
+    ('maxvar-A028', 'maxvar', 0, 0.04987604183134908)
+    ('maxvar-A029', 'maxvar', 0, 0.05050261474566842)
+    ('maxvar-A030', 'maxvar', 0, 0.04965603899013016)
+    ('maxvar-A031', 'maxvar', 0, 0.05666175662692807)
+    ('botorch_default-beacon-s102-A038', 'beacon', 0, 3.2847575939243256e-06)
+    ('bounded_restart-beacon-s102-A038', 'beacon', 0, 3.2847575939243256e-06)
+criterion 3 (I1): largest objective difference 1.366e-08
+criterion 3 (I4): posterior mean outside tolerance 0, largest ratio to tolerance 8.753e-07
+criterion 3 (I4): posterior variance outside tolerance 0, largest ratio to tolerance 2.028e-06
+criterion 3 (I5): decisions failing the selection check 0 []
+criterion 3 (I6): joint sampling ratios to bound
+    {'name': 'bounded_restart-beacon-s101-A040', 'warnings': [], 'warning_count': 0, 'output0_mean_ratio': 0.5657728966020613, 'output0_covariance_ratio': 0.9347380173557106, 'output1_mean_ratio': 0.5329036357050623, 'output1_covariance_ratio': 0.7680334875111667}
+    {'name': 'bounded_restart-beacon-s102-A040', 'warnings': [], 'warning_count': 0, 'output0_mean_ratio': 0.5714893237571524, 'output0_covariance_ratio': 0.6788284715849617, 'output1_mean_ratio': 0.5771900935478536, 'output1_covariance_ratio': 0.7228515781198679}
+    {'name': 'bounded_restart-beacon-s103-A040', 'warnings': [], 'warning_count': 0, 'output0_mean_ratio': 0.5638788360236312, 'output0_covariance_ratio': 0.8250337628770475, 'output1_mean_ratio': 0.5245065321746409, 'output1_covariance_ratio': 0.781555115727528}
+criterion 4 (I7): {'no better start': 20}
+    {'name': 'maxvar-A028', 'method': 'maxvar', 'output': 0, 'restart_objective': -1.554455996878757, 'best_start': -1.5544559968785239, 'gap': 2.3314683517128287e-13, 'verdict': 'no better start', 'statuses': {'SUCCESS': 20}}
+    {'name': 'maxvar-A029', 'method': 'maxvar', 'output': 0, 'restart_objective': -1.546976545180868, 'best_start': -1.5469765451052304, 'gap': 7.563749626626759e-11, 'verdict': 'no better start', 'statuses': {'SUCCESS': 20}}
+    {'name': 'maxvar-A030', 'method': 'maxvar', 'output': 0, 'restart_objective': -1.540854377465848, 'best_start': -1.5408543774652939, 'gap': 5.542233338928781e-13, 'verdict': 'no better start', 'statuses': {'SUCCESS': 20}}
+    {'name': 'maxvar-A031', 'method': 'maxvar', 'output': 0, 'restart_objective': -1.5290814137090343, 'best_start': -1.5290814137023996, 'gap': 6.6346927951599355e-12, 'verdict': 'no better start', 'statuses': {'SUCCESS': 20}}
+    {'name': 'bounded_restart-maxvar-s101-A025', 'method': 'maxvar', 'output': 0, 'restart_objective': -1.663329281867125, 'best_start': -1.6633292818669492, 'gap': 1.758593271006248e-13, 'verdict': 'no better start', 'statuses': {'SUCCESS': 20}}
+    {'name': 'bounded_restart-maxvar-s101-A025', 'method': 'maxvar', 'output': 1, 'restart_objective': -1.6175088778125941, 'best_start': -1.6175088778091522, 'gap': 3.4419134209429103e-12, 'verdict': 'no better start', 'statuses': {'SUCCESS': 20}}
+    {'name': 'bounded_restart-beacon-s101-A025', 'method': 'beacon', 'output': 0, 'restart_objective': -1.608698569827695, 'best_start': -1.608698569826594, 'gap': 1.1008971512183052e-12, 'verdict': 'no better start', 'statuses': {'SUCCESS': 20}}
+    {'name': 'bounded_restart-beacon-s101-A025', 'method': 'beacon', 'output': 1, 'restart_objective': -1.6080830337286214, 'best_start': -1.6080830337227658, 'gap': 5.855538276478001e-12, 'verdict': 'no better start', 'statuses': {'SUCCESS': 20}}
+    {'name': 'bounded_restart-maxvar-s102-A025', 'method': 'maxvar', 'output': 0, 'restart_objective': -1.6884419015201784, 'best_start': -1.688441901494113, 'gap': 2.6065372082939575e-11, 'verdict': 'no better start', 'statuses': {'SUCCESS': 20}}
+    {'name': 'bounded_restart-maxvar-s102-A025', 'method': 'maxvar', 'output': 1, 'restart_objective': -1.6726080907931415, 'best_start': -1.672608090792797, 'gap': 3.446132268436486e-13, 'verdict': 'no better start', 'statuses': {'SUCCESS': 20}}
+    {'name': 'bounded_restart-beacon-s102-A025', 'method': 'beacon', 'output': 0, 'restart_objective': -1.32920564713312, 'best_start': -1.3292056471326947, 'gap': 4.2521541843143495e-13, 'verdict': 'no better start', 'statuses': {'SUCCESS': 20}}
+    {'name': 'bounded_restart-beacon-s102-A025', 'method': 'beacon', 'output': 1, 'restart_objective': -1.3470737863986235, 'best_start': -1.34707378639859, 'gap': 3.352873534367973e-14, 'verdict': 'no better start', 'statuses': {'SUCCESS': 20}}
+    {'name': 'bounded_restart-maxvar-s103-A025', 'method': 'maxvar', 'output': 0, 'restart_objective': -1.6763192913948857, 'best_start': -1.6763192913936862, 'gap': 1.1994849558050191e-12, 'verdict': 'no better start', 'statuses': {'SUCCESS': 20}}
+    {'name': 'bounded_restart-maxvar-s103-A025', 'method': 'maxvar', 'output': 1, 'restart_objective': -1.576759750687623, 'best_start': -1.5767597506133457, 'gap': 7.427725101649685e-11, 'verdict': 'no better start', 'statuses': {'SUCCESS': 20}}
+    {'name': 'bounded_restart-beacon-s103-A025', 'method': 'beacon', 'output': 0, 'restart_objective': -1.6200307583353013, 'best_start': -1.6200307583335505, 'gap': 1.7508217098338719e-12, 'verdict': 'no better start', 'statuses': {'SUCCESS': 20}}
+    {'name': 'bounded_restart-beacon-s103-A025', 'method': 'beacon', 'output': 1, 'restart_objective': -1.5412673928208045, 'best_start': -1.541267392621079, 'gap': 1.9972556941638686e-10, 'verdict': 'no better start', 'statuses': {'SUCCESS': 20}}
+    {'name': 's101-n2', 'method': 'maxvar', 'output': 0, 'restart_objective': -4.59212697147811, 'best_start': -4.592126971477474, 'gap': 6.359357485052897e-13, 'verdict': 'no better start', 'statuses': {'SUCCESS': 20}}
+    {'name': 's101-n2', 'method': 'maxvar', 'output': 1, 'restart_objective': -4.592126971478109, 'best_start': -4.592126971477473, 'gap': 6.359357485052897e-13, 'verdict': 'no better start', 'statuses': {'SUCCESS': 20}}
+    {'name': 's101-n5', 'method': 'maxvar', 'output': 0, 'restart_objective': -2.5312673799861516, 'best_start': -2.531267379968347, 'gap': 1.780442460130871e-11, 'verdict': 'no better start', 'statuses': {'SUCCESS': 20}}
+    {'name': 's101-n5', 'method': 'maxvar', 'output': 1, 'restart_objective': -2.5437774697943536, 'best_start': -2.5437774697931994, 'gap': 1.1541878564003127e-12, 'verdict': 'no better start', 'statuses': {'SUCCESS': 20}}
+
+campaigns
+    bounded_restart-random-s100 completed_budget 40 
+    bounded_restart-maxvar-s100 completed_budget 40 
+    bounded_restart-beacon-s100 completed_budget 40 
+    botorch_default-maxvar-s101 completed_budget 40 
+    botorch_default-beacon-s101 completed_budget 40 
+    botorch_default-maxvar-s102 completed_budget 40 
+    botorch_default-beacon-s102 completed_budget 40 
+    botorch_default-maxvar-s103 completed_budget 40 
+    botorch_default-beacon-s103 completed_budget 40 
+    bounded_restart-maxvar-s101 completed_budget 40 
+    bounded_restart-beacon-s101 completed_budget 40 
+    bounded_restart-maxvar-s102 completed_budget 40 
+    bounded_restart-beacon-s102 completed_budget 40 
+    bounded_restart-maxvar-s103 completed_budget 40 
+    bounded_restart-beacon-s103 completed_budget 40 
+group P: selections differing from default 0 of 4 []
+group N: selections differing from default 0 of 12 []
+group S: selections differing from default 0 of 48 []
+group V: selections differing from default 0 of 360 []

@@ -1,0 +1,72 @@
+C:\Users\user\anaconda3\envs\virtual_sdl\Lib\site-packages\torch\jit\_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+C:\Users\user\anaconda3\envs\virtual_sdl\Lib\site-packages\torch\jit\_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+datasets 68, planner rows 76, model fits 136
+default policy vs Phase 2 history: 60 decisions, largest hyperparameter difference 0.000e+00, same candidate 60
+
+== botorch_default
+failed decisions none
+final statuses {'SUCCESS': 136}
+final messages {'CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH': 74, 'CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL': 62}
+iterations median 19, max 39
+retried fits 0
+fit warnings 0
+largest raw gradient median 1.24e-05, max 1.44e-01
+largest projected gradient median 1.24e-05, max 1.44e-01
+fit seconds total 9.35, median 0.065, max 0.118
+noise 0.002248 .. 0.2561; length scale 0.3306 .. 1.498
+premature stops 4:
+   maxvar-A028 output 0 gain 4.988e-02 (CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH)
+   maxvar-A029 output 0 gain 5.050e-02 (CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH)
+   maxvar-A030 output 0 gain 4.966e-02 (CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH)
+   maxvar-A031 output 0 gain 5.666e-02 (CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH)
+other modes 0:
+
+== strict_lbfgsb
+failed decisions none
+final statuses {'SUCCESS': 136}
+final messages {'CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH': 110, 'CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL': 26}
+iterations median 22, max 41
+retried fits 0
+fit warnings 0
+largest raw gradient median 1.55e-07, max 1.27e-01
+largest projected gradient median 1.55e-07, max 1.27e-01
+fit seconds total 9.84, median 0.072, max 0.139
+noise 0.002248 .. 0.2561; length scale 0.3306 .. 1.498
+premature stops 2:
+   maxvar-A028 output 0 gain 4.988e-02 (CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH)
+   maxvar-A030 output 0 gain 4.966e-02 (CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH)
+other modes 0:
+
+== reference_tolerances_lbfgsb
+failed decisions none
+final statuses {'SUCCESS': 136}
+final messages {'CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH': 125, 'CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL': 11}
+iterations median 23, max 43
+retried fits 5
+fit warnings 5
+largest raw gradient median 8.33e-09, max 1.27e-01
+largest projected gradient median 8.33e-09, max 1.27e-01
+fit seconds total 12.02, median 0.082, max 0.305
+noise 0.002248 .. 0.2561; length scale 0.3306 .. 1.498
+premature stops 2:
+   maxvar-A028 output 0 gain 4.988e-02 (CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH)
+   maxvar-A030 output 0 gain 4.966e-02 (CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH)
+other modes 0:
+
+reference runs 1904, without SUCCESS status 90
+   by start and status {('prior', 'FAILURE'): 50, ('continued_strict_lbfgsb', 'FAILURE'): 7, ('continued_reference_tolerances_lbfgsb', 'FAILURE'): 25, ('from_default_values', 'FAILURE'): 5, ('continued_botorch_default', 'FAILURE'): 3}
+
+== selections default vs strict_lbfgsb: same 76 of 76
+   maxvar-A029 (maxvar): same candidate True, max posterior mean difference 6.581e-01, variance difference 2.381e-01
+   maxvar-A031 (maxvar): same candidate True, max posterior mean difference 6.921e-01, variance difference 2.278e-01
+posterior mean difference median 8.46e-06, max 6.92e-01 (log10 units)
+
+== selections default vs reference_tolerances_lbfgsb: same 73 of 76
+   maxvar-A029 (maxvar): same candidate True, max posterior mean difference 6.581e-01, variance difference 2.381e-01
+   maxvar-A031 (maxvar): same candidate True, max posterior mean difference 6.921e-01, variance difference 2.278e-01
+   beacon-A023 (beacon): same candidate False, max posterior mean difference 2.727e-05, variance difference 9.054e-06
+   beacon-A024 (beacon): same candidate False, max posterior mean difference 1.999e-06, variance difference 1.516e-06
+   beacon-A029 (beacon): same candidate False, max posterior mean difference 1.469e-05, variance difference 3.570e-06
+posterior mean difference median 8.44e-06, max 6.92e-01 (log10 units)

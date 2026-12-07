@@ -1,0 +1,1672 @@
+{
+  "file": {
+    "name": "OEDB Computational Dataset.csv",
+    "bytes": 992364,
+    "sha256": "bd3377b5b1d68d03246414cca72564ebf10bb27d89261b0c47cfaf3559dce780",
+    "rows": 5616,
+    "columns": 20
+  },
+  "columns": [
+    {
+      "column": "ID",
+      "dtype": "int64",
+      "missing": 0,
+      "unique": 5616
+    },
+    {
+      "column": "exp-ID",
+      "dtype": "str",
+      "missing": 5216,
+      "unique": 400
+    },
+    {
+      "column": "Cation",
+      "dtype": "str",
+      "missing": 0,
+      "unique": 3
+    },
+    {
+      "column": "Anion",
+      "dtype": "str",
+      "missing": 0,
+      "unique": 9
+    },
+    {
+      "column": "Solvent",
+      "dtype": "str",
+      "missing": 0,
+      "unique": 26
+    },
+    {
+      "column": "Concentration (mol/kg)",
+      "dtype": "float64",
+      "missing": 0,
+      "unique": 8
+    },
+    {
+      "column": "Ionic Conductivity (mS/cm)",
+      "dtype": "float64",
+      "missing": 21,
+      "unique": 5595
+    },
+    {
+      "column": "Viscosity (mPa·s)",
+      "dtype": "float64",
+      "missing": 0,
+      "unique": 5616
+    },
+    {
+      "column": "Cation's Diffusivity (m²/s)",
+      "dtype": "float64",
+      "missing": 5,
+      "unique": 2233
+    },
+    {
+      "column": "Anion's Diffusivity (m²/s)",
+      "dtype": "float64",
+      "missing": 6,
+      "unique": 2282
+    },
+    {
+      "column": "Solvent's Diffusivity (m²/s)",
+      "dtype": "float64",
+      "missing": 0,
+      "unique": 2283
+    },
+    {
+      "column": "Coordination (Cation←Anion)",
+      "dtype": "float64",
+      "missing": 0,
+      "unique": 5616
+    },
+    {
+      "column": "Coordination (Cation ← Solvent)",
+      "dtype": "float64",
+      "missing": 0,
+      "unique": 5616
+    },
+    {
+      "column": "Density (g/cm³)",
+      "dtype": "float64",
+      "missing": 0,
+      "unique": 5614
+    },
+    {
+      "column": "Anion SMILES",
+      "dtype": "str",
+      "missing": 0,
+      "unique": 9
+    },
+    {
+      "column": "Solvent SMILES",
+      "dtype": "str",
+      "missing": 0,
+      "unique": 26
+    },
+    {
+      "column": "Anion PubChem CID",
+      "dtype": "int64",
+      "missing": 0,
+      "unique": 9
+    },
+    {
+      "column": "Solvent PubChem CID",
+      "dtype": "int64",
+      "missing": 0,
+      "unique": 26
+    },
+    {
+      "column": "x",
+      "dtype": "float64",
+      "missing": 0,
+      "unique": 5616
+    },
+    {
+      "column": "y",
+      "dtype": "float64",
+      "missing": 0,
+      "unique": 5616
+    }
+  ],
+  "composition": {
+    "cations": {
+      "K": 1872,
+      "Li": 1872,
+      "Na": 1872
+    },
+    "anions": {
+      "BETI": 624,
+      "BF4": 624,
+      "ClO4": 624,
+      "DFOB": 624,
+      "FSI": 624,
+      "OTf": 624,
+      "PF6": 624,
+      "TFA": 624,
+      "TFSI": 624
+    },
+    "solvents": {
+      "AN": 216,
+      "Ac": 216,
+      "Ac2O": 216,
+      "BC": 216,
+      "DEC": 216,
+      "DMC": 216,
+      "DMI": 216,
+      "DMSO": 216,
+      "EA": 216,
+      "EB": 216,
+      "EC": 216,
+      "EMC": 216,
+      "EP": 216,
+      "FAN": 216,
+      "FEA": 216,
+      "FEC": 216,
+      "FEMC": 216,
+      "GBL": 216,
+      "GN": 216,
+      "MA": 216,
+      "MB": 216,
+      "MP": 216,
+      "PC": 216,
+      "SN": 216,
+      "TEP": 216,
+      "TMP": 216
+    },
+    "molality_levels": {
+      "0.5": 702,
+      "1.0": 702,
+      "1.5": 702,
+      "2.0": 702,
+      "2.5": 702,
+      "3.0": 702,
+      "3.5": 702,
+      "4.0": 702
+    },
+    "levels": {
+      "Cation": 3,
+      "Anion": 9,
+      "Solvent": 26,
+      "Concentration (mol/kg)": 8
+    },
+    "full_factorial_size": 5616,
+    "duplicate_compositions": 0,
+    "duplicate_ids": 0,
+    "duplicate_rows_ignoring_id": 0,
+    "solvents_with_multiple_smiles": [],
+    "anions_with_multiple_smiles": [],
+    "solvent_smiles": {
+      "AN": "CC#N",
+      "Ac": "CC(=O)C",
+      "Ac2O": "CC(=O)OC(=O)C",
+      "BC": "C[C@H]1[C@@H](OC(=O)O1)C",
+      "DEC": "CCOC(=O)OCC",
+      "DMC": "COC(=O)OC",
+      "DMI": "CN1CCN(C1=O)C",
+      "DMSO": "CS(=O)C",
+      "EA": "CCOC(=O)C",
+      "EB": "CCCC(=O)OCC",
+      "EC": "C1COC(=O)O1",
+      "EMC": "CCOC(=O)OC",
+      "EP": "CCC(=O)OCC",
+      "FAN": "C(C#N)F",
+      "FEA": "CC(=O)OCCF",
+      "FEC": "C1C(OC(=O)O1)F",
+      "FEMC": "COC(=O)OCC(F)(F)F",
+      "GBL": "C1CC(=O)OC1",
+      "GN": "C(CC#N)CC#N",
+      "MA": "CC(=O)CC(=O)OC",
+      "MB": "CCCC(=O)OC",
+      "MP": "CC(=O)C(=O)OC",
+      "PC": "CC1COC(=O)O1",
+      "SN": "C(CC#N)C#N",
+      "TEP": "CCOP(=O)(OCC)OCC",
+      "TMP": "COP(=O)(OC)OC"
+    },
+    "solvent_smiles_with_disconnected_fragments": [],
+    "distinct_solvent_smiles": 26
+  },
+  "quality": {
+    "total_missing_cells": 5248,
+    "rows_with_both_properties_valid": 5595,
+    "properties": {
+      "ID": {
+        "missing": 0,
+        "infinite": 0,
+        "zero": 0,
+        "negative": 0,
+        "quantiles": {
+          "0": 1.0,
+          "0.01": 57.15,
+          "0.25": 1404.75,
+          "0.5": 2808.5,
+          "0.75": 4212.25,
+          "0.99": 5559.85,
+          "1": 5616.0
+        }
+      },
+      "Concentration (mol/kg)": {
+        "missing": 0,
+        "infinite": 0,
+        "zero": 0,
+        "negative": 0,
+        "quantiles": {
+          "0": 0.5,
+          "0.01": 0.5,
+          "0.25": 1.375,
+          "0.5": 2.25,
+          "0.75": 3.125,
+          "0.99": 4.0,
+          "1": 4.0
+        }
+      },
+      "Ionic Conductivity (mS/cm)": {
+        "missing": 21,
+        "infinite": 0,
+        "zero": 0,
+        "negative": 0,
+        "quantiles": {
+          "0": 0.000198866,
+          "0.01": 0.00830607534,
+          "0.25": 0.4254425165,
+          "0.5": 1.649283521,
+          "0.75": 5.0959996575,
+          "0.99": 65.55473974320017,
+          "1": 127.1093345
+        }
+      },
+      "Viscosity (mPa·s)": {
+        "missing": 0,
+        "infinite": 0,
+        "zero": 0,
+        "negative": 0,
+        "quantiles": {
+          "0": 0.162418166,
+          "0.01": 0.41275534395,
+          "0.25": 2.9596558205,
+          "0.5": 7.5575808105,
+          "0.75": 17.548528775,
+          "0.99": 186.35610498500108,
+          "1": 514.9165737
+        }
+      },
+      "Cation's Diffusivity (m²/s)": {
+        "missing": 5,
+        "infinite": 0,
+        "zero": 0,
+        "negative": 0,
+        "quantiles": {
+          "0": 3.78e-14,
+          "0.01": 1.07e-13,
+          "0.25": 1.23e-11,
+          "0.5": 4.93e-11,
+          "0.75": 1.46e-10,
+          "0.99": 1.3189999999999964e-09,
+          "1": 1.87e-09
+        }
+      },
+      "Anion's Diffusivity (m²/s)": {
+        "missing": 6,
+        "infinite": 0,
+        "zero": 0,
+        "negative": 0,
+        "quantiles": {
+          "0": 4.92e-14,
+          "0.01": 8.14e-14,
+          "0.25": 1.28e-11,
+          "0.5": 5.35e-11,
+          "0.75": 1.56e-10,
+          "0.99": 1.3881999999999971e-09,
+          "1": 2.43e-09
+        }
+      },
+      "Solvent's Diffusivity (m²/s)": {
+        "missing": 0,
+        "infinite": 0,
+        "zero": 0,
+        "negative": 0,
+        "quantiles": {
+          "0": 4.32e-14,
+          "0.01": 7.56e-14,
+          "0.25": 2.9575e-11,
+          "0.5": 1.45e-10,
+          "0.75": 4.5524999999999995e-10,
+          "0.99": 2.92e-09,
+          "1": 4.37e-09
+        }
+      },
+      "Coordination (Cation←Anion)": {
+        "missing": 0,
+        "infinite": 0,
+        "zero": 0,
+        "negative": 0,
+        "quantiles": {
+          "0": 0.002130434783,
+          "0.01": 0.0866771212155,
+          "0.25": 1.2535624155,
+          "0.5": 2.1446140265,
+          "0.75": 3.32704782325,
+          "0.99": 9.55390044655001,
+          "1": 12.33675557
+        }
+      },
+      "Coordination (Cation ← Solvent)": {
+        "missing": 0,
+        "infinite": 0,
+        "zero": 0,
+        "negative": 0,
+        "quantiles": {
+          "0": 0.2237385257,
+          "0.01": 0.463167947895,
+          "0.25": 2.1270749395,
+          "0.5": 3.0526362575,
+          "0.75": 4.168775452,
+          "0.99": 6.494834292150003,
+          "1": 8.245958333
+        }
+      },
+      "Density (g/cm³)": {
+        "missing": 0,
+        "infinite": 0,
+        "zero": 0,
+        "negative": 0,
+        "quantiles": {
+          "0": 0.76122772,
+          "0.01": 0.815100665,
+          "0.25": 1.106089125,
+          "0.5": 1.20896685,
+          "0.75": 1.332517675,
+          "0.99": 1.6550700100000002,
+          "1": 1.7817336
+        }
+      },
+      "Anion PubChem CID": {
+        "missing": 0,
+        "infinite": 0,
+        "zero": 0,
+        "negative": 0,
+        "quantiles": {
+          "0": 9886.0,
+          "0.01": 9886.0,
+          "0.25": 84468.0,
+          "0.5": 2758875.0,
+          "0.75": 4176748.0,
+          "0.99": 58152809.0,
+          "1": 58152809.0
+        }
+      },
+      "Solvent PubChem CID": {
+        "missing": 0,
+        "infinite": 0,
+        "zero": 0,
+        "negative": 0,
+        "quantiles": {
+          "0": 180.0,
+          "0.01": 180.0,
+          "0.25": 7303.0,
+          "0.5": 7993.0,
+          "0.75": 11748.0,
+          "0.99": 17761042.0,
+          "1": 17761042.0
+        }
+      },
+      "x": {
+        "missing": 0,
+        "infinite": 0,
+        "zero": 0,
+        "negative": 2931,
+        "quantiles": {
+          "0": -81.36918,
+          "0.01": -76.86934774999999,
+          "0.25": -24.13037425,
+          "0.5": -1.42316975,
+          "0.75": 33.65514725,
+          "0.99": 78.19553000000002,
+          "1": 81.40702
+        }
+      },
+      "y": {
+        "missing": 0,
+        "infinite": 0,
+        "zero": 0,
+        "negative": 2858,
+        "quantiles": {
+          "0": -84.23162,
+          "0.01": -81.8638885,
+          "0.25": -24.9116035,
+          "0.5": -1.0157017,
+          "0.75": 29.317476499999998,
+          "0.99": 73.76224725000009,
+          "1": 77.770775
+        }
+      }
+    },
+    "missing_by_category": {
+      "exp-ID": {
+        "Cation": {
+          "K": 1872,
+          "Na": 1872,
+          "Li": 1472
+        },
+        "Anion": {
+          "BETI": 624,
+          "OTf": 624,
+          "TFA": 624,
+          "DFOB": 570,
+          "PF6": 566,
+          "ClO4": 561,
+          "BF4": 559,
+          "TFSI": 546,
+          "FSI": 542
+        },
+        "Solvent": {
+          "Ac2O": 216,
+          "BC": 216,
+          "DEC": 216,
+          "DMI": 216,
+          "EB": 216,
+          "EP": 216,
+          "FAN": 216,
+          "FEA": 216,
+          "MA": 216,
+          "MB": 216,
+          "MP": 216,
+          "SN": 216,
+          "GN": 210,
+          "FEC": 198,
+          "EC": 196,
+          "FEMC": 196,
+          "PC": 192,
+          "TMP": 192,
+          "TEP": 190,
+          "AN": 182,
+          "DMC": 181,
+          "DMSO": 181,
+          "Ac": 178,
+          "GBL": 178,
+          "EMC": 176,
+          "EA": 174
+        },
+        "Concentration (mol/kg)": {
+          "4.0": 702,
+          "3.5": 670,
+          "3.0": 667,
+          "2.5": 654,
+          "2.0": 638,
+          "1.5": 630,
+          "0.5": 629,
+          "1.0": 626
+        }
+      },
+      "Ionic Conductivity (mS/cm)": {
+        "Cation": {
+          "Na": 10,
+          "K": 6,
+          "Li": 5
+        },
+        "Anion": {
+          "TFA": 10,
+          "OTf": 4,
+          "BF4": 3,
+          "ClO4": 3,
+          "PF6": 1
+        },
+        "Solvent": {
+          "DMC": 5,
+          "EMC": 4,
+          "EA": 3,
+          "EP": 3,
+          "DEC": 2,
+          "TEP": 1,
+          "MP": 1,
+          "EB": 1,
+          "FEMC": 1
+        },
+        "Concentration (mol/kg)": {
+          "0.5": 6,
+          "1.0": 6,
+          "1.5": 4,
+          "2.5": 2,
+          "2.0": 2,
+          "3.5": 1
+        }
+      },
+      "Cation's Diffusivity (m²/s)": {
+        "Cation": {
+          "K": 4,
+          "Na": 1
+        },
+        "Anion": {
+          "BF4": 4,
+          "ClO4": 1
+        },
+        "Solvent": {
+          "TEP": 2,
+          "DMC": 1,
+          "EP": 1,
+          "EA": 1
+        },
+        "Concentration (mol/kg)": {
+          "2.0": 2,
+          "4.0": 1,
+          "3.5": 1,
+          "3.0": 1
+        }
+      },
+      "Anion's Diffusivity (m²/s)": {
+        "Cation": {
+          "K": 5,
+          "Na": 1
+        },
+        "Anion": {
+          "BF4": 5,
+          "ClO4": 1
+        },
+        "Solvent": {
+          "TEP": 2,
+          "BC": 1,
+          "DMC": 1,
+          "EP": 1,
+          "EA": 1
+        },
+        "Concentration (mol/kg)": {
+          "2.0": 3,
+          "4.0": 1,
+          "3.5": 1,
+          "3.0": 1
+        }
+      }
+    },
+    "conflicts_by_name": {
+      "keys": [
+        "Cation",
+        "Anion",
+        "Solvent",
+        "Concentration (mol/kg)"
+      ],
+      "repeated_compositions": 0,
+      "compositions_with_conflicting_values": {
+        "Ionic Conductivity (mS/cm)": 0,
+        "Viscosity (mPa·s)": 0
+      }
+    },
+    "conflicts_by_structure": {
+      "keys": [
+        "Cation",
+        "Anion SMILES",
+        "Solvent SMILES",
+        "Concentration (mol/kg)"
+      ],
+      "repeated_compositions": 0,
+      "compositions_with_conflicting_values": {
+        "Ionic Conductivity (mS/cm)": 0,
+        "Viscosity (mPa·s)": 0
+      }
+    }
+  },
+  "excluded_rows": 21,
+  "subsets": {
+    "LiFSI": {
+      "candidates": 208,
+      "valid_candidates": 208,
+      "budget_share_of_pool": 0.19230769230769232,
+      "cations": 1,
+      "anions": 1,
+      "solvents": 26,
+      "molality_levels": 8,
+      "pearson_linear": -0.209985936914924,
+      "pearson_log10": -0.8482605191598962,
+      "spearman": -0.8497223600198427,
+      "principal_axis_variance_share_log10": 0.924130259579948,
+      "log10_all_defined": true,
+      "statistics": {
+        "Ionic Conductivity (mS/cm)": {
+          "min": 0.008308344,
+          "median": 1.3609000135,
+          "max": 65.98165646,
+          "skew_linear": 3.2815744518242678,
+          "skew_log10": -0.06483944291218197,
+          "decades": 3.899908744413401
+        },
+        "Viscosity (mPa·s)": {
+          "min": 0.237047977,
+          "median": 14.738684670000001,
+          "max": 448.5543848,
+          "skew_linear": 5.016504109530734,
+          "skew_log10": -0.23690982976522837,
+          "decades": 3.276978853094148
+        }
+      },
+      "grid_log10": {
+        "4": {
+          "reachable_cells": 11,
+          "total_cells": 16,
+          "singleton_cells": 1,
+          "largest_cell_share": 0.2980769230769231,
+          "reachability_ceiling_at_budget": 1.0,
+          "analytic_uniform_coverage_at_budget": 0.7252502147300808
+        },
+        "5": {
+          "reachable_cells": 14,
+          "total_cells": 25,
+          "singleton_cells": 3,
+          "largest_cell_share": 0.20673076923076922,
+          "reachability_ceiling_at_budget": 1.0,
+          "analytic_uniform_coverage_at_budget": 0.6829885076924873
+        },
+        "6": {
+          "reachable_cells": 20,
+          "total_cells": 36,
+          "singleton_cells": 4,
+          "largest_cell_share": 0.1778846153846154,
+          "reachability_ceiling_at_budget": 1.0,
+          "analytic_uniform_coverage_at_budget": 0.6687846320266039
+        },
+        "8": {
+          "reachable_cells": 29,
+          "total_cells": 64,
+          "singleton_cells": 5,
+          "largest_cell_share": 0.14903846153846154,
+          "reachability_ceiling_at_budget": 1.0,
+          "analytic_uniform_coverage_at_budget": 0.6027702566356532
+        },
+        "10": {
+          "reachable_cells": 37,
+          "total_cells": 100,
+          "singleton_cells": 8,
+          "largest_cell_share": 0.11538461538461539,
+          "reachability_ceiling_at_budget": 1.0,
+          "analytic_uniform_coverage_at_budget": 0.5552674667842008
+        }
+      },
+      "grid_linear": {
+        "4": {
+          "reachable_cells": 7,
+          "total_cells": 16,
+          "singleton_cells": 1,
+          "largest_cell_share": 0.875,
+          "reachability_ceiling_at_budget": 1.0,
+          "analytic_uniform_coverage_at_budget": 0.6202841039662268
+        },
+        "5": {
+          "reachable_cells": 9,
+          "total_cells": 25,
+          "singleton_cells": 1,
+          "largest_cell_share": 0.8605769230769231,
+          "reachability_ceiling_at_budget": 1.0,
+          "analytic_uniform_coverage_at_budget": 0.561773280328602
+        },
+        "6": {
+          "reachable_cells": 11,
+          "total_cells": 36,
+          "singleton_cells": 3,
+          "largest_cell_share": 0.8557692307692307,
+          "reachability_ceiling_at_budget": 1.0,
+          "analytic_uniform_coverage_at_budget": 0.4852835011527795
+        },
+        "8": {
+          "reachable_cells": 14,
+          "total_cells": 64,
+          "singleton_cells": 5,
+          "largest_cell_share": 0.7884615384615384,
+          "reachability_ceiling_at_budget": 1.0,
+          "analytic_uniform_coverage_at_budget": 0.4822811212864411
+        },
+        "10": {
+          "reachable_cells": 17,
+          "total_cells": 100,
+          "singleton_cells": 9,
+          "largest_cell_share": 0.6730769230769231,
+          "reachability_ceiling_at_budget": 1.0,
+          "analytic_uniform_coverage_at_budget": 0.4443158489963439
+        }
+      },
+      "variance_explained_log10": {
+        "Ionic Conductivity (mS/cm)": {
+          "molality": 0.12908099834178866,
+          "solvent": 0.7839831916718717,
+          "anion": 0.0,
+          "solvent+molality": 0.9130641900136602,
+          "solvent+anion+molality": 0.9130641900136602
+        },
+        "Viscosity (mPa·s)": {
+          "molality": 0.3024907780061368,
+          "solvent": 0.6703149232788765,
+          "anion": 0.0,
+          "solvent+molality": 0.9728057012850135,
+          "solvent+anion+molality": 0.9728057012850135
+        }
+      },
+      "roughness": {
+        "Ionic Conductivity (mS/cm)": {
+          "pooled_log10_residual_sd": 0.1703995336498882,
+          "valid_as_observation_noise": false
+        },
+        "Viscosity (mPa·s)": {
+          "pooled_log10_residual_sd": 0.054635609306090176,
+          "valid_as_observation_noise": false
+        }
+      },
+      "increasing_with_molality_share": {
+        "Ionic Conductivity (mS/cm)": 0.2802197802197802,
+        "Viscosity (mPa·s)": 0.9175824175824175
+      },
+      "scaling_stability": {
+        "pool_sd_log10": [
+          0.8027659420692068,
+          0.5942234224764041
+        ],
+        "degenerate_initial_draws": 0,
+        "initial_sd_over_pool_sd_conductivity": [
+          0.5544977415760031,
+          0.968536285109638,
+          1.4113671371481098
+        ],
+        "initial_sd_over_pool_sd_viscosity": [
+          0.5388699668309882,
+          0.9640239476814849,
+          1.4352559467297257
+        ],
+        "relative_axis_weight_ratio": [
+          0.6656187363566884,
+          1.0011056423326834,
+          1.4713872289750602
+        ],
+        "smallest_initial_sd": [
+          0.1807378853954529,
+          0.13330611617247431
+        ],
+        "quantile_levels": [
+          0.025,
+          0.5,
+          0.975
+        ]
+      }
+    },
+    "LiTFSI": {
+      "candidates": 208,
+      "valid_candidates": 208,
+      "budget_share_of_pool": 0.19230769230769232,
+      "cations": 1,
+      "anions": 1,
+      "solvents": 26,
+      "molality_levels": 8,
+      "pearson_linear": -0.2512745415347512,
+      "pearson_log10": -0.8692680841759647,
+      "spearman": -0.8921231323977322,
+      "principal_axis_variance_share_log10": 0.934634042087982,
+      "log10_all_defined": true,
+      "statistics": {
+        "Ionic Conductivity (mS/cm)": {
+          "min": 0.008683095,
+          "median": 1.1370808795,
+          "max": 89.00333655,
+          "skew_linear": 4.356159894342456,
+          "skew_log10": -0.038877470848894646,
+          "decades": 4.010731735169624
+        },
+        "Viscosity (mPa·s)": {
+          "min": 0.352254789,
+          "median": 15.535186855,
+          "max": 347.1075135,
+          "skew_linear": 5.262808177940988,
+          "skew_log10": -0.4588010643946762,
+          "decades": 2.9936071083514326
+        }
+      },
+      "grid_log10": {
+        "4": {
+          "reachable_cells": 10,
+          "total_cells": 16,
+          "singleton_cells": 1,
+          "largest_cell_share": 0.3317307692307692,
+          "reachability_ceiling_at_budget": 1.0,
+          "analytic_uniform_coverage_at_budget": 0.8303664138446423
+        },
+        "5": {
+          "reachable_cells": 13,
+          "total_cells": 25,
+          "singleton_cells": 1,
+          "largest_cell_share": 0.21634615384615385,
+          "reachability_ceiling_at_budget": 1.0,
+          "analytic_uniform_coverage_at_budget": 0.7879735753758211
+        },
+        "6": {
+          "reachable_cells": 19,
+          "total_cells": 36,
+          "singleton_cells": 3,
+          "largest_cell_share": 0.1778846153846154,
+          "reachability_ceiling_at_budget": 1.0,
+          "analytic_uniform_coverage_at_budget": 0.6909741196824744
+        },
+        "8": {
+          "reachable_cells": 30,
+          "total_cells": 64,
+          "singleton_cells": 6,
+          "largest_cell_share": 0.13942307692307693,
+          "reachability_ceiling_at_budget": 1.0,
+          "analytic_uniform_coverage_at_budget": 0.5569128499311251
+        },
+        "10": {
+          "reachable_cells": 40,
+          "total_cells": 100,
+          "singleton_cells": 8,
+          "largest_cell_share": 0.10576923076923077,
+          "reachability_ceiling_at_budget": 1.0,
+          "analytic_uniform_coverage_at_budget": 0.5275286672201922
+        }
+      },
+      "grid_linear": {
+        "4": {
+          "reachable_cells": 7,
+          "total_cells": 16,
+          "singleton_cells": 2,
+          "largest_cell_share": 0.8942307692307693,
+          "reachability_ceiling_at_budget": 1.0,
+          "analytic_uniform_coverage_at_budget": 0.5125014598844042
+        },
+        "5": {
+          "reachable_cells": 9,
+          "total_cells": 25,
+          "singleton_cells": 4,
+          "largest_cell_share": 0.875,
+          "reachability_ceiling_at_budget": 1.0,
+          "analytic_uniform_coverage_at_budget": 0.4521703808753814
+        },
+        "6": {
+          "reachable_cells": 10,
+          "total_cells": 36,
+          "singleton_cells": 5,
+          "largest_cell_share": 0.8509615384615384,
+          "reachability_ceiling_at_budget": 1.0,
+          "analytic_uniform_coverage_at_budget": 0.4756704552526012
+        },
+        "8": {
+          "reachable_cells": 12,
+          "total_cells": 64,
+          "singleton_cells": 5,
+          "largest_cell_share": 0.7692307692307693,
+          "reachability_ceiling_at_budget": 1.0,
+          "analytic_uniform_coverage_at_budget": 0.4865406567636178
+        },
+        "10": {
+          "reachable_cells": 14,
+          "total_cells": 100,
+          "singleton_cells": 8,
+          "largest_cell_share": 0.6682692307692307,
+          "reachability_ceiling_at_budget": 1.0,
+          "analytic_uniform_coverage_at_budget": 0.466541369227195
+        }
+      },
+      "variance_explained_log10": {
+        "Ionic Conductivity (mS/cm)": {
+          "molality": 0.191055885658856,
+          "solvent": 0.7183362351696077,
+          "anion": 0.0,
+          "solvent+molality": 0.9093921208284638,
+          "solvent+anion+molality": 0.9093921208284638
+        },
+        "Viscosity (mPa·s)": {
+          "molality": 0.30414436240571463,
+          "solvent": 0.6417360952694476,
+          "anion": 1.1102230246251565e-16,
+          "solvent+molality": 0.9458804576751624,
+          "solvent+anion+molality": 0.9458804576751624
+        }
+      },
+      "roughness": {
+        "Ionic Conductivity (mS/cm)": {
+          "pooled_log10_residual_sd": 0.18183249915492783,
+          "valid_as_observation_noise": false
+        },
+        "Viscosity (mPa·s)": {
+          "pooled_log10_residual_sd": 0.059447602623446553,
+          "valid_as_observation_noise": false
+        }
+      },
+      "increasing_with_molality_share": {
+        "Ionic Conductivity (mS/cm)": 0.34615384615384615,
+        "Viscosity (mPa·s)": 0.8901098901098901
+      },
+      "scaling_stability": {
+        "pool_sd_log10": [
+          0.8249583946389241,
+          0.5484829800338865
+        ],
+        "degenerate_initial_draws": 0,
+        "initial_sd_over_pool_sd_conductivity": [
+          0.5760999553057965,
+          0.970642329569636,
+          1.389683720146015
+        ],
+        "initial_sd_over_pool_sd_viscosity": [
+          0.5379027965416074,
+          0.9673026514040104,
+          1.4290307522373789
+        ],
+        "relative_axis_weight_ratio": [
+          0.6809197860086402,
+          1.0090855700305992,
+          1.491840662096849
+        ],
+        "smallest_initial_sd": [
+          0.23614081987964078,
+          0.09089129279006644
+        ],
+        "quantile_levels": [
+          0.025,
+          0.5,
+          0.975
+        ]
+      }
+    },
+    "LiFSI+LiTFSI": {
+      "candidates": 416,
+      "valid_candidates": 416,
+      "budget_share_of_pool": 0.09615384615384616,
+      "cations": 1,
+      "anions": 2,
+      "solvents": 26,
+      "molality_levels": 8,
+      "pearson_linear": -0.21949698191395164,
+      "pearson_log10": -0.8551523630204179,
+      "spearman": -0.8684251671878442,
+      "principal_axis_variance_share_log10": 0.9275761815102093,
+      "log10_all_defined": true,
+      "statistics": {
+        "Ionic Conductivity (mS/cm)": {
+          "min": 0.008308344,
+          "median": 1.2691575665000001,
+          "max": 89.00333655,
+          "skew_linear": 3.7193663868627342,
+          "skew_log10": -0.05694537605789606,
+          "decades": 4.0298918179137555
+        },
+        "Viscosity (mPa·s)": {
+          "min": 0.237047977,
+          "median": 15.177310935000001,
+          "max": 448.5543848,
+          "skew_linear": 5.4171457199509785,
+          "skew_log10": -0.3354833456099192,
+          "decades": 3.276978853094148
+        }
+      },
+      "grid_log10": {
+        "4": {
+          "reachable_cells": 10,
+          "total_cells": 16,
+          "singleton_cells": 0,
+          "largest_cell_share": 0.32211538461538464,
+          "reachability_ceiling_at_budget": 1.0,
+          "analytic_uniform_coverage_at_budget": 0.7791006550442783
+        },
+        "5": {
+          "reachable_cells": 13,
+          "total_cells": 25,
+          "singleton_cells": 1,
+          "largest_cell_share": 0.19471153846153846,
+          "reachability_ceiling_at_budget": 1.0,
+          "analytic_uniform_coverage_at_budget": 0.7444716886161244
+        },
+        "6": {
+          "reachable_cells": 21,
+          "total_cells": 36,
+          "singleton_cells": 2,
+          "largest_cell_share": 0.1778846153846154,
+          "reachability_ceiling_at_budget": 1.0,
+          "analytic_uniform_coverage_at_budget": 0.6037572150308402
+        },
+        "8": {
+          "reachable_cells": 31,
+          "total_cells": 64,
+          "singleton_cells": 3,
+          "largest_cell_share": 0.13701923076923078,
+          "reachability_ceiling_at_budget": 1.0,
+          "analytic_uniform_coverage_at_budget": 0.5303641834191541
+        },
+        "10": {
+          "reachable_cells": 42,
+          "total_cells": 100,
+          "singleton_cells": 7,
+          "largest_cell_share": 0.0985576923076923,
+          "reachability_ceiling_at_budget": 0.9523809523809523,
+          "analytic_uniform_coverage_at_budget": 0.4849536662606633
+        }
+      },
+      "grid_linear": {
+        "4": {
+          "reachable_cells": 7,
+          "total_cells": 16,
+          "singleton_cells": 1,
+          "largest_cell_share": 0.8966346153846154,
+          "reachability_ceiling_at_budget": 1.0,
+          "analytic_uniform_coverage_at_budget": 0.5120585462319347
+        },
+        "5": {
+          "reachable_cells": 9,
+          "total_cells": 25,
+          "singleton_cells": 1,
+          "largest_cell_share": 0.8798076923076923,
+          "reachability_ceiling_at_budget": 1.0,
+          "analytic_uniform_coverage_at_budget": 0.47755108025683013
+        },
+        "6": {
+          "reachable_cells": 11,
+          "total_cells": 36,
+          "singleton_cells": 1,
+          "largest_cell_share": 0.875,
+          "reachability_ceiling_at_budget": 1.0,
+          "analytic_uniform_coverage_at_budget": 0.4246905503182199
+        },
+        "8": {
+          "reachable_cells": 13,
+          "total_cells": 64,
+          "singleton_cells": 1,
+          "largest_cell_share": 0.8293269230769231,
+          "reachability_ceiling_at_budget": 1.0,
+          "analytic_uniform_coverage_at_budget": 0.44177419438346877
+        },
+        "10": {
+          "reachable_cells": 18,
+          "total_cells": 100,
+          "singleton_cells": 5,
+          "largest_cell_share": 0.75,
+          "reachability_ceiling_at_budget": 1.0,
+          "analytic_uniform_coverage_at_budget": 0.374659477169041
+        }
+      },
+      "variance_explained_log10": {
+        "Ionic Conductivity (mS/cm)": {
+          "molality": 0.1574247196322548,
+          "solvent": 0.744345090783499,
+          "anion": 0.005841799111669155,
+          "solvent+molality": 0.9017698104157538,
+          "solvent+anion+molality": 0.9076116095274229
+        },
+        "Viscosity (mPa·s)": {
+          "molality": 0.30266494423380474,
+          "solvent": 0.6539192247097262,
+          "anion": 3.0305920106110662e-05,
+          "solvent+molality": 0.9565841689435308,
+          "solvent+anion+molality": 0.9566144748636369
+        }
+      },
+      "roughness": {
+        "Ionic Conductivity (mS/cm)": {
+          "pooled_log10_residual_sd": 0.17620876654841297,
+          "valid_as_observation_noise": false
+        },
+        "Viscosity (mPa·s)": {
+          "pooled_log10_residual_sd": 0.0570923254996805,
+          "valid_as_observation_noise": false
+        }
+      },
+      "increasing_with_molality_share": {
+        "Ionic Conductivity (mS/cm)": 0.3131868131868132,
+        "Viscosity (mPa·s)": 0.9038461538461539
+      },
+      "scaling_stability": {
+        "pool_sd_log10": [
+          0.8153415877728822,
+          0.5711300548183804
+        ],
+        "degenerate_initial_draws": 0,
+        "initial_sd_over_pool_sd_conductivity": [
+          0.5686900047380301,
+          0.9763177544181734,
+          1.397771358020904
+        ],
+        "initial_sd_over_pool_sd_viscosity": [
+          0.5377199214734384,
+          0.9635649851432291,
+          1.4661587989553824
+        ],
+        "relative_axis_weight_ratio": [
+          0.6801110356551548,
+          1.0135650633697306,
+          1.5197279527220555
+        ],
+        "smallest_initial_sd": [
+          0.20558540324090985,
+          0.10219617312243809
+        ],
+        "quantile_levels": [
+          0.025,
+          0.5,
+          0.975
+        ]
+      }
+    },
+    "LiFSI+LiTFSI+LiPF6": {
+      "candidates": 624,
+      "valid_candidates": 624,
+      "budget_share_of_pool": 0.0641025641025641,
+      "cations": 1,
+      "anions": 3,
+      "solvents": 26,
+      "molality_levels": 8,
+      "pearson_linear": -0.2105869238934821,
+      "pearson_log10": -0.848588451537114,
+      "spearman": -0.8534242252129889,
+      "principal_axis_variance_share_log10": 0.9242942257685565,
+      "log10_all_defined": true,
+      "statistics": {
+        "Ionic Conductivity (mS/cm)": {
+          "min": 0.008308344,
+          "median": 1.524887541,
+          "max": 125.74414,
+          "skew_linear": 3.797435930029703,
+          "skew_log10": -0.07563271299874785,
+          "decades": 4.179973285127536
+        },
+        "Viscosity (mPa·s)": {
+          "min": 0.237047977,
+          "median": 13.74468328,
+          "max": 448.5543848,
+          "skew_linear": 5.567632063350683,
+          "skew_log10": -0.29405621399224013,
+          "decades": 3.276978853094148
+        }
+      },
+      "grid_log10": {
+        "4": {
+          "reachable_cells": 10,
+          "total_cells": 16,
+          "singleton_cells": 1,
+          "largest_cell_share": 0.32211538461538464,
+          "reachability_ceiling_at_budget": 1.0,
+          "analytic_uniform_coverage_at_budget": 0.7639369131682084
+        },
+        "5": {
+          "reachable_cells": 14,
+          "total_cells": 25,
+          "singleton_cells": 1,
+          "largest_cell_share": 0.20673076923076922,
+          "reachability_ceiling_at_budget": 1.0,
+          "analytic_uniform_coverage_at_budget": 0.7114091779961262
+        },
+        "6": {
+          "reachable_cells": 22,
+          "total_cells": 36,
+          "singleton_cells": 3,
+          "largest_cell_share": 0.17307692307692307,
+          "reachability_ceiling_at_budget": 1.0,
+          "analytic_uniform_coverage_at_budget": 0.5823286892652257
+        },
+        "8": {
+          "reachable_cells": 31,
+          "total_cells": 64,
+          "singleton_cells": 3,
+          "largest_cell_share": 0.1233974358974359,
+          "reachability_ceiling_at_budget": 1.0,
+          "analytic_uniform_coverage_at_budget": 0.5308643658055221
+        },
+        "10": {
+          "reachable_cells": 44,
+          "total_cells": 100,
+          "singleton_cells": 4,
+          "largest_cell_share": 0.09294871794871795,
+          "reachability_ceiling_at_budget": 0.9090909090909091,
+          "analytic_uniform_coverage_at_budget": 0.4666613941198583
+        }
+      },
+      "grid_linear": {
+        "4": {
+          "reachable_cells": 7,
+          "total_cells": 16,
+          "singleton_cells": 0,
+          "largest_cell_share": 0.8974358974358975,
+          "reachability_ceiling_at_budget": 1.0,
+          "analytic_uniform_coverage_at_budget": 0.5136334853001139
+        },
+        "5": {
+          "reachable_cells": 9,
+          "total_cells": 25,
+          "singleton_cells": 0,
+          "largest_cell_share": 0.8814102564102564,
+          "reachability_ceiling_at_budget": 1.0,
+          "analytic_uniform_coverage_at_budget": 0.4607652942015038
+        },
+        "6": {
+          "reachable_cells": 11,
+          "total_cells": 36,
+          "singleton_cells": 0,
+          "largest_cell_share": 0.8685897435897436,
+          "reachability_ceiling_at_budget": 1.0,
+          "analytic_uniform_coverage_at_budget": 0.4148407951339742
+        },
+        "8": {
+          "reachable_cells": 14,
+          "total_cells": 64,
+          "singleton_cells": 1,
+          "largest_cell_share": 0.8365384615384616,
+          "reachability_ceiling_at_budget": 1.0,
+          "analytic_uniform_coverage_at_budget": 0.4026155753851606
+        },
+        "10": {
+          "reachable_cells": 18,
+          "total_cells": 100,
+          "singleton_cells": 3,
+          "largest_cell_share": 0.782051282051282,
+          "reachability_ceiling_at_budget": 1.0,
+          "analytic_uniform_coverage_at_budget": 0.3597608202701136
+        }
+      },
+      "variance_explained_log10": {
+        "Ionic Conductivity (mS/cm)": {
+          "molality": 0.110190051691481,
+          "solvent": 0.7562060271780746,
+          "anion": 0.03240988320164162,
+          "solvent+molality": 0.8663960788695555,
+          "solvent+anion+molality": 0.898805962071197
+        },
+        "Viscosity (mPa·s)": {
+          "molality": 0.267148829902617,
+          "solvent": 0.676766279832728,
+          "anion": 0.012200182388369729,
+          "solvent+molality": 0.9439151097353451,
+          "solvent+anion+molality": 0.9561152921237149
+        }
+      },
+      "roughness": {
+        "Ionic Conductivity (mS/cm)": {
+          "pooled_log10_residual_sd": 0.17296771254219473,
+          "valid_as_observation_noise": false
+        },
+        "Viscosity (mPa·s)": {
+          "pooled_log10_residual_sd": 0.05887842890149891,
+          "valid_as_observation_noise": false
+        }
+      },
+      "increasing_with_molality_share": {
+        "Ionic Conductivity (mS/cm)": 0.336996336996337,
+        "Viscosity (mPa·s)": 0.8901098901098901
+      },
+      "scaling_stability": {
+        "pool_sd_log10": [
+          0.8230704104051467,
+          0.5699279560874269
+        ],
+        "degenerate_initial_draws": 0,
+        "initial_sd_over_pool_sd_conductivity": [
+          0.5446542448652368,
+          0.9761147432788486,
+          1.4329844132218803
+        ],
+        "initial_sd_over_pool_sd_viscosity": [
+          0.5424075244176199,
+          0.9732906650126714,
+          1.4414613871104118
+        ],
+        "relative_axis_weight_ratio": [
+          0.6581297817985438,
+          1.0106025072275941,
+          1.4766807654680023
+        ],
+        "smallest_initial_sd": [
+          0.25305441324606126,
+          0.11157227797768716
+        ],
+        "quantile_levels": [
+          0.025,
+          0.5,
+          0.975
+        ]
+      }
+    },
+    "Li (all anions)": {
+      "candidates": 1872,
+      "valid_candidates": 1867,
+      "budget_share_of_pool": 0.021424745581146223,
+      "cations": 1,
+      "anions": 9,
+      "solvents": 26,
+      "molality_levels": 8,
+      "pearson_linear": -0.18730299068957454,
+      "pearson_log10": -0.6065490365174071,
+      "spearman": -0.603916833140346,
+      "principal_axis_variance_share_log10": 0.803274518258704,
+      "log10_all_defined": true,
+      "statistics": {
+        "Ionic Conductivity (mS/cm)": {
+          "min": 0.001455219,
+          "median": 0.986050297,
+          "max": 125.74414,
+          "skew_linear": 4.486587089616041,
+          "skew_log10": -0.014888634476794277,
+          "decades": 4.936559398522466
+        },
+        "Viscosity (mPa·s)": {
+          "min": 0.178974465,
+          "median": 10.53952969,
+          "max": 448.5543848,
+          "skew_linear": 5.39691407689578,
+          "skew_log10": -0.19472948082333022,
+          "decades": 3.399024033560546
+        }
+      },
+      "grid_log10": {
+        "4": {
+          "reachable_cells": 15,
+          "total_cells": 16,
+          "singleton_cells": 1,
+          "largest_cell_share": 0.289234065345474,
+          "reachability_ceiling_at_budget": 1.0,
+          "analytic_uniform_coverage_at_budget": 0.563379437140486
+        },
+        "5": {
+          "reachable_cells": 21,
+          "total_cells": 25,
+          "singleton_cells": 1,
+          "largest_cell_share": 0.22174611676486342,
+          "reachability_ceiling_at_budget": 1.0,
+          "analytic_uniform_coverage_at_budget": 0.5246513542180855
+        },
+        "6": {
+          "reachable_cells": 27,
+          "total_cells": 36,
+          "singleton_cells": 1,
+          "largest_cell_share": 0.2147830744509909,
+          "reachability_ceiling_at_budget": 1.0,
+          "analytic_uniform_coverage_at_budget": 0.5052927689164548
+        },
+        "8": {
+          "reachable_cells": 45,
+          "total_cells": 64,
+          "singleton_cells": 6,
+          "largest_cell_share": 0.13069094804499196,
+          "reachability_ceiling_at_budget": 0.8888888888888888,
+          "analytic_uniform_coverage_at_budget": 0.3882267320452708
+        },
+        "10": {
+          "reachable_cells": 65,
+          "total_cells": 100,
+          "singleton_cells": 10,
+          "largest_cell_share": 0.09105516871987145,
+          "reachability_ceiling_at_budget": 0.6153846153846154,
+          "analytic_uniform_coverage_at_budget": 0.33280239970979
+        }
+      },
+      "grid_linear": {
+        "4": {
+          "reachable_cells": 7,
+          "total_cells": 16,
+          "singleton_cells": 0,
+          "largest_cell_share": 0.9260846277450455,
+          "reachability_ceiling_at_budget": 1.0,
+          "analytic_uniform_coverage_at_budget": 0.4292165929415078
+        },
+        "5": {
+          "reachable_cells": 9,
+          "total_cells": 25,
+          "singleton_cells": 0,
+          "largest_cell_share": 0.9121585431173005,
+          "reachability_ceiling_at_budget": 1.0,
+          "analytic_uniform_coverage_at_budget": 0.3885151052234044
+        },
+        "6": {
+          "reachable_cells": 11,
+          "total_cells": 36,
+          "singleton_cells": 0,
+          "largest_cell_share": 0.90037493304767,
+          "reachability_ceiling_at_budget": 1.0,
+          "analytic_uniform_coverage_at_budget": 0.352158100996232
+        },
+        "8": {
+          "reachable_cells": 14,
+          "total_cells": 64,
+          "singleton_cells": 0,
+          "largest_cell_share": 0.8768077129084092,
+          "reachability_ceiling_at_budget": 1.0,
+          "analytic_uniform_coverage_at_budget": 0.3336377683927516
+        },
+        "10": {
+          "reachable_cells": 18,
+          "total_cells": 100,
+          "singleton_cells": 2,
+          "largest_cell_share": 0.825923942153187,
+          "reachability_ceiling_at_budget": 1.0,
+          "analytic_uniform_coverage_at_budget": 0.30868783930861377
+        }
+      },
+      "variance_explained_log10": {
+        "Ionic Conductivity (mS/cm)": {
+          "molality": 0.05216638489860703,
+          "solvent": 0.6418571862812705,
+          "anion": 0.09828957865636734,
+          "solvent+molality": 0.6941550316692968,
+          "solvent+anion+molality": 0.7919717418423076
+        },
+        "Viscosity (mPa·s)": {
+          "molality": 0.21843486178487515,
+          "solvent": 0.6768317818578693,
+          "anion": 0.05055419252135096,
+          "solvent+molality": 0.8960530185671753,
+          "solvent+anion+molality": 0.9471296794205519
+        }
+      },
+      "roughness": {
+        "Ionic Conductivity (mS/cm)": {
+          "pooled_log10_residual_sd": 0.1873140679708067,
+          "valid_as_observation_noise": false
+        },
+        "Viscosity (mPa·s)": {
+          "pooled_log10_residual_sd": 0.06443966557841273,
+          "valid_as_observation_noise": false
+        }
+      },
+      "increasing_with_molality_share": {
+        "Ionic Conductivity (mS/cm)": 0.3900796080832823,
+        "Viscosity (mPa·s)": 0.8909981628903858
+      },
+      "scaling_stability": {
+        "pool_sd_log10": [
+          0.8111922014010003,
+          0.5782308018091508
+        ],
+        "degenerate_initial_draws": 0,
+        "initial_sd_over_pool_sd_conductivity": [
+          0.5522716645359564,
+          0.9675507470432381,
+          1.4382997309449002
+        ],
+        "initial_sd_over_pool_sd_viscosity": [
+          0.555805816494724,
+          0.9724216130998999,
+          1.414439847061353
+        ],
+        "relative_axis_weight_ratio": [
+          0.6175589651299144,
+          1.0044444523088014,
+          1.550561650728451
+        ],
+        "smallest_initial_sd": [
+          0.23672883497949906,
+          0.12967013316579998
+        ],
+        "quantile_levels": [
+          0.025,
+          0.5,
+          0.975
+        ]
+      }
+    },
+    "All": {
+      "candidates": 5616,
+      "valid_candidates": 5595,
+      "budget_share_of_pool": 0.0071492403932082215,
+      "cations": 3,
+      "anions": 9,
+      "solvents": 26,
+      "molality_levels": 8,
+      "pearson_linear": -0.18569507522200188,
+      "pearson_log10": -0.48078925712336656,
+      "spearman": -0.4742956436290766,
+      "principal_axis_variance_share_log10": 0.740394628561683,
+      "log10_all_defined": true,
+      "statistics": {
+        "Ionic Conductivity (mS/cm)": {
+          "min": 0.000198866,
+          "median": 1.649283521,
+          "max": 127.1093345,
+          "skew_linear": 3.971185651532254,
+          "skew_log10": -0.42733653574920083,
+          "decades": 5.80561690650708
+        },
+        "Viscosity (mPa·s)": {
+          "min": 0.162418166,
+          "median": 7.578442822,
+          "max": 514.9165737,
+          "skew_linear": 5.88095748243846,
+          "skew_log10": 0.0323568149608188,
+          "decades": 3.5011022685584905
+        }
+      },
+      "grid_log10": {
+        "4": {
+          "reachable_cells": 15,
+          "total_cells": 16,
+          "singleton_cells": 1,
+          "largest_cell_share": 0.3297587131367292,
+          "reachability_ceiling_at_budget": 1.0,
+          "analytic_uniform_coverage_at_budget": 0.5470915116843237
+        },
+        "5": {
+          "reachable_cells": 21,
+          "total_cells": 25,
+          "singleton_cells": 1,
+          "largest_cell_share": 0.3420911528150134,
+          "reachability_ceiling_at_budget": 1.0,
+          "analytic_uniform_coverage_at_budget": 0.5069713345938347
+        },
+        "6": {
+          "reachable_cells": 29,
+          "total_cells": 36,
+          "singleton_cells": 3,
+          "largest_cell_share": 0.20607685433422698,
+          "reachability_ceiling_at_budget": 1.0,
+          "analytic_uniform_coverage_at_budget": 0.43308669219135365
+        },
+        "8": {
+          "reachable_cells": 45,
+          "total_cells": 64,
+          "singleton_cells": 5,
+          "largest_cell_share": 0.15192135835567472,
+          "reachability_ceiling_at_budget": 0.8888888888888888,
+          "analytic_uniform_coverage_at_budget": 0.37187987188595184
+        },
+        "10": {
+          "reachable_cells": 64,
+          "total_cells": 100,
+          "singleton_cells": 5,
+          "largest_cell_share": 0.09919571045576407,
+          "reachability_ceiling_at_budget": 0.625,
+          "analytic_uniform_coverage_at_budget": 0.3165939392178715
+        }
+      },
+      "grid_linear": {
+        "4": {
+          "reachable_cells": 7,
+          "total_cells": 16,
+          "singleton_cells": 0,
+          "largest_cell_share": 0.9251117068811439,
+          "reachability_ceiling_at_budget": 1.0,
+          "analytic_uniform_coverage_at_budget": 0.4127537477037163
+        },
+        "5": {
+          "reachable_cells": 9,
+          "total_cells": 25,
+          "singleton_cells": 0,
+          "largest_cell_share": 0.9022341376228775,
+          "reachability_ceiling_at_budget": 1.0,
+          "analytic_uniform_coverage_at_budget": 0.37650526205409407
+        },
+        "6": {
+          "reachable_cells": 11,
+          "total_cells": 36,
+          "singleton_cells": 0,
+          "largest_cell_share": 0.8850759606791778,
+          "reachability_ceiling_at_budget": 1.0,
+          "analytic_uniform_coverage_at_budget": 0.3501666185902983
+        },
+        "8": {
+          "reachable_cells": 15,
+          "total_cells": 64,
+          "singleton_cells": 1,
+          "largest_cell_share": 0.8605898123324397,
+          "reachability_ceiling_at_budget": 1.0,
+          "analytic_uniform_coverage_at_budget": 0.3081894990855447
+        },
+        "10": {
+          "reachable_cells": 19,
+          "total_cells": 100,
+          "singleton_cells": 1,
+          "largest_cell_share": 0.8305630026809652,
+          "reachability_ceiling_at_budget": 1.0,
+          "analytic_uniform_coverage_at_budget": 0.2819261527970687
+        }
+      },
+      "variance_explained_log10": {
+        "Ionic Conductivity (mS/cm)": {
+          "molality": 0.012681299060121276,
+          "solvent": 0.6296757315609572,
+          "anion": 0.057839525033640204,
+          "solvent+molality": 0.6421471142204978,
+          "solvent+anion+molality": 0.7006042206570244
+        },
+        "Viscosity (mPa·s)": {
+          "molality": 0.1551251965824182,
+          "solvent": 0.7013554196531087,
+          "anion": 0.04976491531096561,
+          "solvent+molality": 0.8575347729778453,
+          "solvent+anion+molality": 0.9083962662857383
+        }
+      },
+      "roughness": {
+        "Ionic Conductivity (mS/cm)": {
+          "pooled_log10_residual_sd": 0.19269130966146847,
+          "valid_as_observation_noise": false
+        },
+        "Viscosity (mPa·s)": {
+          "pooled_log10_residual_sd": 0.06778746653476869,
+          "valid_as_observation_noise": false
+        }
+      },
+      "increasing_with_molality_share": {
+        "Ionic Conductivity (mS/cm)": 0.46944614755773556,
+        "Viscosity (mPa·s)": 0.8655221745350501
+      },
+      "scaling_stability": {
+        "pool_sd_log10": [
+          0.8453950203110304,
+          0.5641106612766965
+        ],
+        "degenerate_initial_draws": 0,
+        "initial_sd_over_pool_sd_conductivity": [
+          0.5168669494257763,
+          0.9563284505460607,
+          1.5018013651615922
+        ],
+        "initial_sd_over_pool_sd_viscosity": [
+          0.550211603160201,
+          0.9611713761277556,
+          1.4441478350556503
+        ],
+        "relative_axis_weight_ratio": [
+          0.6010874567041837,
+          0.9946044056696566,
+          1.6225102904897901
+        ],
+        "smallest_initial_sd": [
+          0.2038549790108926,
+          0.15940910042459178
+        ],
+        "quantile_levels": [
+          0.025,
+          0.5,
+          0.975
+        ]
+      }
+    }
+  }
+}

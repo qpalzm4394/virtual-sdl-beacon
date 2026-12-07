@@ -1,0 +1,7 @@
+scenario,method,campaigns,not_evaluable,attempts,accepted,response_failures,invalid_observations,retries,successful_retries,exhausted_candidates,computational_failures,software_failures,budget_violations,accepted_candidate_reselections,exhausted_candidate_selections,unknown_candidate_selections,immediate_retry_violations,retry_success_rate,accepted_per_attempted,statuses,termination_reasons
+fault_free,random,20,0,800,800,0,0,0,0,0,0,0,0,0,0,0,0,not applicable,1.0,"{""completed_budget"": 20}","{""the experiment attempt budget is used up"": 20}"
+fault_free,maxvar,20,0,800,800,0,0,0,0,0,0,0,0,0,0,0,0,not applicable,1.0,"{""completed_budget"": 20}","{""the experiment attempt budget is used up"": 20}"
+fault_free,beacon,20,0,800,800,0,0,0,0,0,0,0,0,0,0,0,0,not applicable,1.0,"{""completed_budget"": 20}","{""the experiment attempt budget is used up"": 20}"
+fault_injected,random,20,0,800,653,71,76,115,86,29,0,0,0,0,0,0,0,0.7478260869565218,0.81625,"{""completed_budget"": 20}","{""the experiment attempt budget is used up"": 20}"
+fault_injected,maxvar,20,0,800,653,71,76,115,86,29,0,0,0,0,0,0,0,0.7478260869565218,0.81625,"{""completed_budget"": 20}","{""the experiment attempt budget is used up"": 20}"
+fault_injected,beacon,20,0,800,653,71,76,115,86,29,0,0,0,0,0,0,0,0.7478260869565218,0.81625,"{""completed_budget"": 20}","{""the experiment attempt budget is used up"": 20}"

@@ -1,0 +1,25 @@
+{
+  "name": "lifsi_benchmark_v1",
+  "methods": ["random", "maxvar", "beacon"],
+  "scenarios": {
+    "fault_free": {"response_failure": 0.0, "invalid_observation": 0.0},
+    "fault_injected": {"response_failure": 0.1, "invalid_observation": 0.1}
+  },
+  "benchmark_seeds": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19],
+  "development_seeds": [100, 101, 102, 103],
+  "initial_selections": 10,
+  "attempt_budget": 40,
+  "max_attempts_per_candidate": 2,
+  "primary_bins": 8,
+  "sensitivity_bins": [5, 10],
+  "accepted_checkpoint": 30,
+  "bootstrap": {"seed": 20261204, "resamples": 10000, "confidence": 0.95},
+  "representative_seed": 0,
+  "frozen": {
+    "pool_size": 208,
+    "fit_policy": "bounded_restart",
+    "neighbours": 10,
+    "tie_relative_tolerance": 1e-9,
+    "minimum_model_observations": 2
+  }
+}

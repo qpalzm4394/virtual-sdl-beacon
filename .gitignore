@@ -1,0 +1,26 @@
+# Python and tool caches
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+*.egg-info/
+.ipynb_checkpoints/
+
+# Local environments, editor and agent settings
+.venv/
+.env
+.env.*
+.vscode/
+.claude/
+
+# Material that is obtained separately and is not redistributed here
+# (see docs/data_acquisition.md and THIRD_PARTY_NOTICES.md)
+/data/
+/third_party/
+/references/
+
+# Outputs of local reproduction runs. Keeping them ignored leaves the working
+# tree clean, which the benchmark runner requires for benchmark seeds.
+/results/reproduction/

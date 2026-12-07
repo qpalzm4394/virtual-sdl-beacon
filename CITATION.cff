@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below, and cite BEACON and the Open Electrolyte Database as described in THIRD_PARTY_NOTICES.md."
+type: software
+title: "Virtual SDL: Behavior-Space Exploration and Operational Reliability for Electrolyte Discovery"
+authors:
+  - given-names: Hyungjun
+    family-names: Kim
+license: MIT

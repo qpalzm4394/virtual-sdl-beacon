@@ -1,0 +1,166 @@
+== fits
+fit records 4340
+distinct (ordered accepted list, output) 4092
+distinct (accepted set, output) 4092
+restart count distribution {1: 4310, 2: 30}
+cumulative gain > 1e-06: records 30, distinct ordered 29, distinct set 29
+cumulative gain > 0.01: records 12, distinct ordered 11, distinct set 11
+first restart gain > 1e-06: records 30, distinct ordered 29, distinct set 29
+first restart gain > 0.01: records 12, distinct ordered 11, distinct set 11
+cumulative gain >= 0.01 records 12
+largest cumulative gain 0.07832570809124317
+largest single-restart gain 0.07832570808886463
+largest later-restart gain 1.753431460027599e-07
+smallest cumulative gain -4.440892098500626e-16
+restart statuses {'SUCCESS': 4370}
+initial optimizer runs per fit {1: 4340}
+fields of a fit record ['constant_mean_standardized', 'healthy', 'largest_gradient', 'largest_projected_gradient', 'lengthscale', 'noise_variance_standardized', 'objective_after', 'objective_before', 'objective_initial_fit', 'optimization_warnings', 'optimizer_results', 'outcome_mean', 'outcome_sd', 'outputscale', 'policy', 'restart_count', 'restarts', 'seconds', 'warnings']
+
+== all fits with cumulative gain > 1e-6
+fault_free     beacon seed 19 A020 output 0 n 19 gain 0.0783257 initial [SUCCESS | CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH | it 10] restarts 2 grad after r1 2.7e-05 final grad 8.39e-07
+fault_injected beacon seed 19 A023 output 0 n 19 gain 0.0740453 initial [SUCCESS | CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH | it 10] restarts 2 grad after r1 2.16e-05 final grad 2.44e-06
+fault_free     beacon seed  8 A024 output 1 n 23 gain 0.0672417 initial [SUCCESS | CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH | it 8] restarts 2 grad after r1 2.41e-05 final grad 7.72e-07
+fault_free     beacon seed  8 A025 output 1 n 24 gain 0.0657337 initial [SUCCESS | CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH | it 8] restarts 2 grad after r1 3.71e-05 final grad 4.33e-07
+fault_free     maxvar seed 19 A025 output 0 n 24 gain 0.0583906 initial [SUCCESS | CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH | it 8] restarts 2 grad after r1 4.23e-06 final grad 4.23e-06
+fault_free     maxvar seed 19 A027 output 0 n 26 gain 0.0558914 initial [SUCCESS | CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH | it 8] restarts 2 grad after r1 1.43e-05 final grad 2.33e-06
+fault_injected beacon seed 13 A038 output 0 n 32 gain 0.0180051 initial [SUCCESS | CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH | it 6] restarts 2 grad after r1 0.000281 final grad 0.000117
+fault_free     maxvar seed  5 A021 output 1 n 20 gain 0.0175245 initial [SUCCESS | CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH | it 7] restarts 2 grad after r1 5.54e-06 final grad 5.54e-06
+fault_free     maxvar seed  8 A034 output 0 n 33 gain 0.0147088 initial [SUCCESS | CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH | it 10] restarts 2 grad after r1 3.52e-07 final grad 3.52e-07
+fault_free     maxvar seed 13 A034 output 0 n 33 gain 0.0118178 initial [SUCCESS | CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH | it 11] restarts 2 grad after r1 9.74e-06 final grad 9.74e-06
+fault_injected beacon seed 16 A026 output 1 n 23 gain 0.0112191 initial [SUCCESS | CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH | it 7] restarts 2 grad after r1 3.12e-06 final grad 3.12e-06
+fault_injected beacon seed 16 A028 output 1 n 23 gain 0.0112191 initial [SUCCESS | CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH | it 7] restarts 2 grad after r1 3.12e-06 final grad 3.12e-06
+fault_free     beacon seed  5 A033 output 1 n 32 gain 0.00907714 initial [SUCCESS | CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH | it 7] restarts 2 grad after r1 1.88e-05 final grad 9.68e-07
+fault_injected beacon seed 10 A036 output 1 n 28 gain 0.00378171 initial [SUCCESS | CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH | it 19] restarts 2 grad after r1 3.65e-05 final grad 4.56e-05
+fault_free     maxvar seed  3 A035 output 0 n 34 gain 0.00350981 initial [SUCCESS | CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH | it 7] restarts 2 grad after r1 0.000146 final grad 4.12e-06
+fault_free     maxvar seed  4 A022 output 1 n 21 gain 0.00202262 initial [SUCCESS | CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH | it 7] restarts 2 grad after r1 0.000509 final grad 2.97e-05
+fault_free     maxvar seed  4 A023 output 1 n 22 gain 0.0015068 initial [SUCCESS | CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH | it 7] restarts 2 grad after r1 4.84e-06 final grad 4.84e-06
+fault_free     maxvar seed 10 A037 output 1 n 36 gain 0.000148969 initial [SUCCESS | CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH | it 21] restarts 2 grad after r1 0.000301 final grad 0.000291
+fault_injected beacon seed  0 A026 output 0 n 19 gain 0.000116592 initial [SUCCESS | CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH | it 19] restarts 2 grad after r1 0.00052 final grad 0.00052
+fault_free     beacon seed  9 A040 output 0 n 39 gain 4.13874e-05 initial [SUCCESS | CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH | it 20] restarts 2 grad after r1 0.000291 final grad 4.75e-05
+fault_free     beacon seed  4 A039 output 0 n 38 gain 3.97864e-05 initial [SUCCESS | CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH | it 29] restarts 2 grad after r1 0.000976 final grad 0.00499
+fault_free     maxvar seed 10 A039 output 1 n 38 gain 3.23875e-05 initial [SUCCESS | CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH | it 16] restarts 2 grad after r1 9.96e-05 final grad 1.07e-05
+fault_free     maxvar seed 19 A040 output 1 n 39 gain 1.41115e-05 initial [SUCCESS | CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH | it 16] restarts 2 grad after r1 2.41e-05 final grad 7.56e-06
+fault_free     beacon seed 10 A031 output 1 n 30 gain 1.0386e-05 initial [SUCCESS | CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH | it 35] restarts 2 grad after r1 0.000807 final grad 0.0196
+fault_injected maxvar seed 19 A030 output 1 n 26 gain 8.74762e-06 initial [SUCCESS | CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH | it 22] restarts 2 grad after r1 9.3e-06 final grad 9.3e-06
+fault_injected maxvar seed 19 A035 output 1 n 30 gain 5.92091e-06 initial [SUCCESS | CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH | it 18] restarts 2 grad after r1 3.4e-05 final grad 1.42e-05
+fault_free     maxvar seed 18 A039 output 1 n 38 gain 5.07032e-06 initial [SUCCESS | CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH | it 20] restarts 2 grad after r1 1.05e-05 final grad 0.000206
+fault_injected beacon seed  4 A039 output 0 n 31 gain 2.97322e-06 initial [SUCCESS | CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH | it 38] restarts 2 grad after r1 0.000544 final grad 0.000544
+fault_free     beacon seed 14 A022 output 1 n 21 gain 1.59874e-06 initial [SUCCESS | CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH | it 19] restarts 2 grad after r1 0.000227 final grad 0.00136
+fault_injected beacon seed  1 A031 output 0 n 26 gain 1.23186e-06 initial [SUCCESS | CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH | it 28] restarts 2 grad after r1 0.000131 final grad 0.000436
+
+== largest case, full record without restarts list
+{
+ "seconds": 0.14494859986007214,
+ "warnings": [],
+ "optimization_warnings": 0,
+ "objective_before": -1.986401086372134,
+ "objective_initial_fit": -1.7011448952367758,
+ "objective_after": -1.6228191871455326,
+ "restart_count": 2,
+ "largest_gradient": {
+  "likelihood.noise_covar.raw_noise": 5.5218926986455585e-08,
+  "model.mean_module.raw_constant": 8.38599664487738e-07,
+  "model.covar_module.raw_outputscale": 7.459942827116317e-07,
+  "model.covar_module.base_kernel.raw_lengthscale": 5.570260265264082e-07
+ },
+ "largest_projected_gradient": 8.38599664487738e-07,
+ "policy": "bounded_restart",
+ "optimizer_results": [
+  {
+   "status": "SUCCESS",
+   "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "iterations": 10,
+   "loss": 1.7011448952367758
+  }
+ ],
+ "healthy": true,
+ "lengthscale": [
+  0.6198121972480877
+ ],
+ "outputscale": 0.9773065440594761,
+ "noise_variance_standardized": 0.005600072494853738,
+ "constant_mean_standardized": -0.02571463814146373,
+ "outcome_mean": 0.11551983510495749,
+ "outcome_sd": 0.7605932259785982
+}
+[
+ {
+  "restart": 1,
+  "objective": -1.6228191871479112,
+  "gain": 0.07832570808886463,
+  "status": "SUCCESS",
+  "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+  "iterations": 21,
+  "largest_projected_gradient": 2.696786352984759e-05,
+  "warnings": [],
+  "lengthscale": [
+   0.6198121983838742
+  ],
+  "outputscale": 0.9773065471894631,
+  "noise_variance_standardized": 0.005599896438703348,
+  "constant_mean_standardized": -0.025714632716235898,
+  "outcome_mean": 0.11551983510495749,
+  "outcome_sd": 0.7605932259785982
+ },
+ {
+  "restart": 2,
+  "objective": -1.6228191871455326,
+  "gain": 2.3785418079569354e-12,
+  "status": "SUCCESS",
+  "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+  "iterations": 1,
+  "largest_projected_gradient": 8.38599664487738e-07,
+  "warnings": [],
+  "lengthscale": [
+   0.6198121972480877
+  ],
+  "outputscale": 0.9773065440594761,
+  "noise_variance_standardized": 0.005600072494853738,
+  "constant_mean_standardized": -0.02571463814146373,
+  "outcome_mean": 0.11551983510495749,
+  "outcome_sd": 0.7605932259785982
+ }
+]
+
+== initial optimizer messages over all fits
+{'CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL': 2869, 'CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH': 1471}
+initial messages of fits with gain >= 0.01
+{'CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH': 12}
+gain >= 0.01 by output {1: 5, 0: 7}
+gain >= 0.01 by scenario, method {('fault_free', 'maxvar'): 5, ('fault_free', 'beacon'): 3, ('fault_injected', 'beacon'): 4}
+
+== table cross-check
+fits.csv rows 4340 largest restart_gain 0.07832570809124317
+
+== solvents
+fault_free random min 19 max 23 campaigns 20 {21: 3, 22: 9, 23: 4, 20: 3, 19: 1}
+fault_free maxvar min 26 max 26 campaigns 20 {26: 20}
+fault_free beacon min 23 max 26 campaigns 20 {25: 9, 24: 6, 26: 3, 23: 2}
+fault_injected random min 17 max 22 campaigns 20 {18: 4, 19: 5, 22: 1, 21: 3, 20: 4, 17: 3}
+fault_injected maxvar min 26 max 26 campaigns 20 {26: 20}
+fault_injected beacon min 19 max 25 campaigns 20 {21: 3, 22: 5, 23: 6, 20: 1, 24: 2, 19: 2, 25: 1}
+
+== operations from histories
+('fault_free', 'random') {'ACCEPTED': 800, 'accepted': 800, 'attempts': 800, 'failed_retries_exhausted': 0, 'retries': 0, 'successful_retries': 0, 'unsuccessful': 0, 'unsuccessful_first': 0} unretried seeds []
+('fault_free', 'maxvar') {'ACCEPTED': 800, 'accepted': 800, 'attempts': 800, 'failed_retries_exhausted': 0, 'retries': 0, 'successful_retries': 0, 'unsuccessful': 0, 'unsuccessful_first': 0} unretried seeds []
+('fault_free', 'beacon') {'ACCEPTED': 800, 'accepted': 800, 'attempts': 800, 'failed_retries_exhausted': 0, 'retries': 0, 'successful_retries': 0, 'unsuccessful': 0, 'unsuccessful_first': 0} unretried seeds []
+('fault_injected', 'random') {'ACCEPTED': 653, 'FAILED': 71, 'REJECTED': 76, 'accepted': 653, 'attempts': 800, 'failed_retries_exhausted': 29, 'retries': 115, 'successful_retries': 86, 'unsuccessful': 147, 'unsuccessful_first': 118, 'unsuccessful_first_at_attempt_40': 3} unretried seeds [5, 7, 13]
+('fault_injected', 'maxvar') {'ACCEPTED': 653, 'FAILED': 71, 'REJECTED': 76, 'accepted': 653, 'attempts': 800, 'failed_retries_exhausted': 29, 'retries': 115, 'successful_retries': 86, 'unsuccessful': 147, 'unsuccessful_first': 118, 'unsuccessful_first_at_attempt_40': 3} unretried seeds [5, 7, 13]
+('fault_injected', 'beacon') {'ACCEPTED': 653, 'FAILED': 71, 'REJECTED': 76, 'accepted': 653, 'attempts': 800, 'failed_retries_exhausted': 29, 'retries': 115, 'successful_retries': 86, 'unsuccessful': 147, 'unsuccessful_first': 118, 'unsuccessful_first_at_attempt_40': 3} unretried seeds [5, 7, 13]
+operational.csv agrees with the histories
+
+== provenance over 120 histories
+project_commit {'cad1421c894aa6ed61a331283e40572e97b25ec9': 120}
+uncommitted_changes {'False': 120}
+source_sha256 {'4b2fb33c765962d5b1045ebf2b29e92e4021ba1c27e8f561a0c21e3908119a74': 120}
+protocol_sha256 {'c7dee88303284d6193981f0e1c9ba48fe3677fe783868a1853aef475c857576f': 120}
+official_beacon_commit {'df4578f2518cc1da0d5eda627b26b96439d5b9af': 120}
+raw_sha256 {'bd3377b5b1d68d03246414cca72564ebf10bb27d89261b0c47cfaf3559dce780': 120}
+
+== intervals with an end within 1e-9 of zero
+beacon_minus_maxvar fault_free final_8 ci_low -0.05172413793103449 ci_high 1.1102230246251566e-17
+fault_free_minus_fault_injected maxvar final_5 ci_low -1.1102230246251566e-17 ci_high 0.05357142857142856
+beacon_minus_maxvar fault_free final_8 level 0.025: integer cell sums at order statistics 249, 250 = -30, -30 (divide by 20 x 29)
+beacon_minus_maxvar fault_free final_8 level 0.975: integer cell sums at order statistics 9749, 9750 = 0, 0 (divide by 20 x 29)
+fault_free_minus_fault_injected maxvar final_5 level 0.025: integer cell sums at order statistics 249, 250 = 0, 0 (divide by 20 x 14)
+fault_free_minus_fault_injected maxvar final_5 level 0.975: integer cell sums at order statistics 9749, 9750 = 15, 15 (divide by 20 x 14)

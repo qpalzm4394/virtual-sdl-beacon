@@ -1,0 +1,22 @@
+C:\Users\user\anaconda3\envs\virtual_sdl\Lib\site-packages\torch\jit\_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+C:\Users\user\anaconda3\envs\virtual_sdl\Lib\site-packages\torch\jit\_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+== botorch_default with restarts: 136 fits
+every restart status SUCCESS True
+settled within the restart limit 136
+restart counts {1: 132, 2: 4}
+warnings none
+largest projected gradient 2.440e-04
+fit seconds total 10.85
+premature stops by the continuation test 0: []
+MaxVar selections changed by restarting: none
+== strict_lbfgsb with restarts: 136 fits
+every restart status SUCCESS False
+settled within the restart limit 136
+restart counts {1: 134, 2: 2}
+warnings ['OptimizationWarning: `scipy_minimize` terminated with status OptimizationStatus.FAILURE, displaying original message from `scipy.optimize.minimize`: ABNORMAL: ', 'OptimizationWarning: `scipy_minimize` terminated with status OptimizationStatus.FAILURE, displaying original message from `scipy.optimize.minimize`: ABNORMAL: ', 'OptimizationWarning: `scipy_minimize` terminated with status OptimizationStatus.FAILURE, displaying original message from `scipy.optimize.minimize`: ABNORMAL: ', 'OptimizationWarning: `scipy_minimize` terminated with status OptimizationStatus.FAILURE, displaying original message from `scipy.optimize.minimize`: ABNORMAL: ', 'OptimizationWarning: `scipy_minimize` terminated with status OptimizationStatus.FAILURE, displaying original message from `scipy.optimize.minimize`: ABNORMAL: ']
+largest projected gradient 1.629e-05
+fit seconds total 12.15
+premature stops by the continuation test 0: []
+MaxVar selections changed by restarting: none

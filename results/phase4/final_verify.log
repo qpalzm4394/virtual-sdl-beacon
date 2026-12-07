@@ -1,0 +1,347 @@
+C:\Users\user\anaconda3\envs\virtual_sdl\Lib\site-packages\torch\jit\_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+C:\Users\user\anaconda3\envs\virtual_sdl\Lib\site-packages\torch\jit\_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+{
+ "protocol": "lifsi_benchmark_v1",
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19
+ ],
+ "campaigns": 120,
+ "statuses": {
+  "completed_budget": 120
+ },
+ "not_evaluable": [],
+ "reachable_cells": {
+  "8": 29,
+  "5": 14,
+  "10": 37
+ }
+}
+campaign random-s0-20261204T163704
+A001 initial  candidate 2717 ACCEPTED (accepted 1) 
+A002 initial  candidate 2785 ACCEPTED (accepted 2) 
+A003 initial  candidate 2738 ACCEPTED (accepted 3) 
+A004 initial  candidate 2710 ACCEPTED (accepted 4) 
+A005 initial  candidate 2892 ACCEPTED (accepted 5) 
+A006 initial  candidate 2788 ACCEPTED (accepted 6) 
+A007 initial  candidate 2821 ACCEPTED (accepted 7) 
+A008 initial  candidate 2827 ACCEPTED (accepted 8) 
+A009 initial  candidate 2795 ACCEPTED (accepted 9) 
+A010 initial  candidate 2859 ACCEPTED (accepted 10) 
+A011 planner  candidate 2800 ACCEPTED (accepted 11) 
+A012 planner  candidate 2880 ACCEPTED (accepted 12) 
+A013 planner  candidate 2834 ACCEPTED (accepted 13) 
+A014 planner  candidate 2734 ACCEPTED (accepted 14) 
+A015 planner  candidate 2769 ACCEPTED (accepted 15) 
+A016 planner  candidate 2746 ACCEPTED (accepted 16) 
+A017 planner  candidate 2784 ACCEPTED (accepted 17) 
+A018 planner  candidate 2858 ACCEPTED (accepted 18) 
+A019 planner  candidate 2742 ACCEPTED (accepted 19) 
+A020 planner  candidate 2852 ACCEPTED (accepted 20) 
+A021 planner  candidate 2806 ACCEPTED (accepted 21) 
+A022 planner  candidate 2879 ACCEPTED (accepted 22) 
+A023 planner  candidate 2878 ACCEPTED (accepted 23) 
+A024 planner  candidate 2732 ACCEPTED (accepted 24) 
+A025 planner  candidate 2712 ACCEPTED (accepted 25) 
+A026 planner  candidate 2773 ACCEPTED (accepted 26) 
+A027 planner  candidate 2820 ACCEPTED (accepted 27) 
+A028 planner  candidate 2801 ACCEPTED (accepted 28) 
+A029 planner  candidate 2719 ACCEPTED (accepted 29) 
+A030 planner  candidate 2896 ACCEPTED (accepted 30) 
+A031 planner  candidate 2830 ACCEPTED (accepted 31) 
+A032 planner  candidate 2814 ACCEPTED (accepted 32) 
+A033 planner  candidate 2912 ACCEPTED (accepted 33) 
+A034 planner  candidate 2727 ACCEPTED (accepted 34) 
+A035 planner  candidate 2735 ACCEPTED (accepted 35) 
+A036 planner  candidate 2881 ACCEPTED (accepted 36) 
+A037 planner  candidate 2863 ACCEPTED (accepted 37) 
+A038 planner  candidate 2888 ACCEPTED (accepted 38) 
+A039 planner  candidate 2774 ACCEPTED (accepted 39) 
+A040 planner  candidate 2861 ACCEPTED (accepted 40) 
+status completed_budget: 40 attempts, 40 accepted, 0.03 s; history in results\phase4\verification\rerun\fault_free\random
+campaign maxvar-s0-20261204T163704
+A001 initial  candidate 2717 ACCEPTED (accepted 1) 
+A002 initial  candidate 2785 ACCEPTED (accepted 2) 
+A003 initial  candidate 2738 ACCEPTED (accepted 3) 
+A004 initial  candidate 2710 ACCEPTED (accepted 4) 
+A005 initial  candidate 2892 ACCEPTED (accepted 5) 
+A006 initial  candidate 2788 ACCEPTED (accepted 6) 
+A007 initial  candidate 2821 ACCEPTED (accepted 7) 
+A008 initial  candidate 2827 ACCEPTED (accepted 8) 
+A009 initial  candidate 2795 ACCEPTED (accepted 9) 
+A010 initial  candidate 2859 ACCEPTED (accepted 10) 
+A011 planner  candidate 2808 ACCEPTED (accepted 11) 
+A012 planner  candidate 2888 ACCEPTED (accepted 12) 
+A013 planner  candidate 2848 ACCEPTED (accepted 13) 
+A014 planner  candidate 2729 ACCEPTED (accepted 14) 
+A015 planner  candidate 2776 ACCEPTED (accepted 15) 
+A016 planner  candidate 2753 ACCEPTED (accepted 16) 
+A017 planner  candidate 2816 ACCEPTED (accepted 17) 
+A018 planner  candidate 2873 ACCEPTED (accepted 18) 
+A019 planner  candidate 2752 ACCEPTED (accepted 19) 
+A020 planner  candidate 2865 ACCEPTED (accepted 20) 
+A021 planner  candidate 2840 ACCEPTED (accepted 21) 
+A022 planner  candidate 2897 ACCEPTED (accepted 22) 
+A023 planner  candidate 2912 ACCEPTED (accepted 23) 
+A024 planner  candidate 2721 ACCEPTED (accepted 24) 
+A025 planner  candidate 2768 ACCEPTED (accepted 25) 
+A026 planner  candidate 2777 ACCEPTED (accepted 26) 
+A027 planner  candidate 2856 ACCEPTED (accepted 27) 
+A028 planner  candidate 2809 ACCEPTED (accepted 28) 
+A029 planner  candidate 2728 ACCEPTED (accepted 29) 
+A030 planner  candidate 2905 ACCEPTED (accepted 30) 
+A031 planner  candidate 2872 ACCEPTED (accepted 31) 
+A032 planner  candidate 2833 ACCEPTED (accepted 32) 
+A033 planner  candidate 2904 ACCEPTED (accepted 33) 
+A034 planner  candidate 2745 ACCEPTED (accepted 34) 
+A035 planner  candidate 2736 ACCEPTED (accepted 35) 
+A036 planner  candidate 2881 ACCEPTED (accepted 36) 
+A037 planner  candidate 2880 ACCEPTED (accepted 37) 
+A038 planner  candidate 2849 ACCEPTED (accepted 38) 
+A039 planner  candidate 2760 ACCEPTED (accepted 39) 
+A040 planner  candidate 2841 ACCEPTED (accepted 40) 
+status completed_budget: 40 attempts, 40 accepted, 4.78 s; history in results\phase4\verification\rerun\fault_free\maxvar
+campaign beacon-s0-20261204T163709
+A001 initial  candidate 2717 ACCEPTED (accepted 1) 
+A002 initial  candidate 2785 ACCEPTED (accepted 2) 
+A003 initial  candidate 2738 ACCEPTED (accepted 3) 
+A004 initial  candidate 2710 ACCEPTED (accepted 4) 
+A005 initial  candidate 2892 ACCEPTED (accepted 5) 
+A006 initial  candidate 2788 ACCEPTED (accepted 6) 
+A007 initial  candidate 2821 ACCEPTED (accepted 7) 
+A008 initial  candidate 2827 ACCEPTED (accepted 8) 
+A009 initial  candidate 2795 ACCEPTED (accepted 9) 
+A010 initial  candidate 2859 ACCEPTED (accepted 10) 
+A011 planner  candidate 2834 ACCEPTED (accepted 11) 
+A012 planner  candidate 2896 ACCEPTED (accepted 12) 
+A013 planner  candidate 2894 ACCEPTED (accepted 13) 
+A014 planner  candidate 2753 ACCEPTED (accepted 14) 
+A015 planner  candidate 2893 ACCEPTED (accepted 15) 
+A016 planner  candidate 2723 ACCEPTED (accepted 16) 
+A017 planner  candidate 2774 ACCEPTED (accepted 17) 
+A018 planner  candidate 2808 ACCEPTED (accepted 18) 
+A019 planner  candidate 2889 ACCEPTED (accepted 19) 
+A020 planner  candidate 2777 ACCEPTED (accepted 20) 
+A021 planner  candidate 2803 ACCEPTED (accepted 21) 
+A022 planner  candidate 2800 ACCEPTED (accepted 22) 
+A023 planner  candidate 2849 ACCEPTED (accepted 23) 
+A024 planner  candidate 2728 ACCEPTED (accepted 24) 
+A025 planner  candidate 2865 ACCEPTED (accepted 25) 
+A026 planner  candidate 2883 ACCEPTED (accepted 26) 
+A027 planner  candidate 2748 ACCEPTED (accepted 27) 
+A028 planner  candidate 2872 ACCEPTED (accepted 28) 
+A029 planner  candidate 2832 ACCEPTED (accepted 29) 
+A030 planner  candidate 2768 ACCEPTED (accepted 30) 
+A031 planner  candidate 2725 ACCEPTED (accepted 31) 
+A032 planner  candidate 2890 ACCEPTED (accepted 32) 
+A033 planner  candidate 2912 ACCEPTED (accepted 33) 
+A034 planner  candidate 2848 ACCEPTED (accepted 34) 
+A035 planner  candidate 2880 ACCEPTED (accepted 35) 
+A036 planner  candidate 2873 ACCEPTED (accepted 36) 
+A037 planner  candidate 2730 ACCEPTED (accepted 37) 
+A038 planner  candidate 2899 ACCEPTED (accepted 38) 
+A039 planner  candidate 2721 ACCEPTED (accepted 39) 
+A040 planner  candidate 2705 ACCEPTED (accepted 40) 
+status completed_budget: 40 attempts, 40 accepted, 5.71 s; history in results\phase4\verification\rerun\fault_free\beacon
+campaign random-s0-20261204T163715
+A001 initial  candidate 2717 ACCEPTED (accepted 1) 
+A002 initial  candidate 2785 ACCEPTED (accepted 2) 
+A003 initial  candidate 2738 ACCEPTED (accepted 3) 
+A004 initial  candidate 2710 FAILED (accepted 3) instrument failure: the virtual instrument returned no response
+A004 retry: attempt and budget limits allow it (retrying)
+A005 initial  candidate 2710 ACCEPTED (accepted 4) 
+A006 initial  candidate 2892 ACCEPTED (accepted 5) 
+A007 initial  candidate 2788 ACCEPTED (accepted 6) 
+A008 initial  candidate 2821 ACCEPTED (accepted 7) 
+A009 initial  candidate 2827 ACCEPTED (accepted 8) 
+A010 initial  candidate 2795 ACCEPTED (accepted 9) 
+A011 initial  candidate 2859 FAILED (accepted 9) instrument failure: the virtual instrument returned no response
+A011 retry: attempt and budget limits allow it (retrying)
+A012 initial  candidate 2859 ACCEPTED (accepted 10) 
+A013 planner  candidate 2834 ACCEPTED (accepted 11) 
+A014 planner  candidate 2734 ACCEPTED (accepted 12) 
+A015 planner  candidate 2769 ACCEPTED (accepted 13) 
+A016 planner  candidate 2746 ACCEPTED (accepted 14) 
+A017 planner  candidate 2786 ACCEPTED (accepted 15) 
+A018 planner  candidate 2858 ACCEPTED (accepted 16) 
+A019 planner  candidate 2742 ACCEPTED (accepted 17) 
+A020 planner  candidate 2852 REJECTED (accepted 17) viscosity is not positive
+A020 retry: attempt and budget limits allow it (retrying)
+A021 planner  candidate 2852 FAILED (accepted 17) instrument failure: the virtual instrument returned no response
+A021 no_retry: attempt limit per candidate reached (EXHAUSTED)
+A022 planner  candidate 2879 REJECTED (accepted 17) viscosity is not finite
+A022 retry: attempt and budget limits allow it (retrying)
+A023 planner  candidate 2879 REJECTED (accepted 17) conductivity is not finite
+A023 no_retry: attempt limit per candidate reached (EXHAUSTED)
+A024 planner  candidate 2733 ACCEPTED (accepted 18) 
+A025 planner  candidate 2712 ACCEPTED (accepted 19) 
+A026 planner  candidate 2774 ACCEPTED (accepted 20) 
+A027 planner  candidate 2822 ACCEPTED (accepted 21) 
+A028 planner  candidate 2802 ACCEPTED (accepted 22) 
+A029 planner  candidate 2719 ACCEPTED (accepted 23) 
+A030 planner  candidate 2895 ACCEPTED (accepted 24) 
+A031 planner  candidate 2830 ACCEPTED (accepted 25) 
+A032 planner  candidate 2814 ACCEPTED (accepted 26) 
+A033 planner  candidate 2912 ACCEPTED (accepted 27) 
+A034 planner  candidate 2727 ACCEPTED (accepted 28) 
+A035 planner  candidate 2736 ACCEPTED (accepted 29) 
+A036 planner  candidate 2881 ACCEPTED (accepted 30) 
+A037 planner  candidate 2864 ACCEPTED (accepted 31) 
+A038 planner  candidate 2888 REJECTED (accepted 31) conductivity is not finite
+A038 retry: attempt and budget limits allow it (retrying)
+A039 planner  candidate 2888 REJECTED (accepted 31) conductivity is not finite
+A039 no_retry: attempt limit per candidate reached (EXHAUSTED)
+A040 planner  candidate 2862 ACCEPTED (accepted 32) 
+status completed_budget: 40 attempts, 32 accepted, 0.05 s; history in results\phase4\verification\rerun\fault_injected\random
+campaign maxvar-s0-20261204T163715
+A001 initial  candidate 2717 ACCEPTED (accepted 1) 
+A002 initial  candidate 2785 ACCEPTED (accepted 2) 
+A003 initial  candidate 2738 ACCEPTED (accepted 3) 
+A004 initial  candidate 2710 FAILED (accepted 3) instrument failure: the virtual instrument returned no response
+A004 retry: attempt and budget limits allow it (retrying)
+A005 initial  candidate 2710 ACCEPTED (accepted 4) 
+A006 initial  candidate 2892 ACCEPTED (accepted 5) 
+A007 initial  candidate 2788 ACCEPTED (accepted 6) 
+A008 initial  candidate 2821 ACCEPTED (accepted 7) 
+A009 initial  candidate 2827 ACCEPTED (accepted 8) 
+A010 initial  candidate 2795 ACCEPTED (accepted 9) 
+A011 initial  candidate 2859 FAILED (accepted 9) instrument failure: the virtual instrument returned no response
+A011 retry: attempt and budget limits allow it (retrying)
+A012 initial  candidate 2859 ACCEPTED (accepted 10) 
+A013 planner  candidate 2848 ACCEPTED (accepted 11) 
+A014 planner  candidate 2752 ACCEPTED (accepted 12) 
+A015 planner  candidate 2776 ACCEPTED (accepted 13) 
+A016 planner  candidate 2753 ACCEPTED (accepted 14) 
+A017 planner  candidate 2816 ACCEPTED (accepted 15) 
+A018 planner  candidate 2873 ACCEPTED (accepted 16) 
+A019 planner  candidate 2736 ACCEPTED (accepted 17) 
+A020 planner  candidate 2881 REJECTED (accepted 17) viscosity is not positive
+A020 retry: attempt and budget limits allow it (retrying)
+A021 planner  candidate 2881 FAILED (accepted 17) instrument failure: the virtual instrument returned no response
+A021 no_retry: attempt limit per candidate reached (EXHAUSTED)
+A022 planner  candidate 2897 REJECTED (accepted 17) viscosity is not finite
+A022 retry: attempt and budget limits allow it (retrying)
+A023 planner  candidate 2897 REJECTED (accepted 17) conductivity is not finite
+A023 no_retry: attempt limit per candidate reached (EXHAUSTED)
+A024 planner  candidate 2761 ACCEPTED (accepted 18) 
+A025 planner  candidate 2728 ACCEPTED (accepted 19) 
+A026 planner  candidate 2801 ACCEPTED (accepted 20) 
+A027 planner  candidate 2872 ACCEPTED (accepted 21) 
+A028 planner  candidate 2833 ACCEPTED (accepted 22) 
+A029 planner  candidate 2784 ACCEPTED (accepted 23) 
+A030 planner  candidate 2905 ACCEPTED (accepted 24) 
+A031 planner  candidate 2888 ACCEPTED (accepted 25) 
+A032 planner  candidate 2849 ACCEPTED (accepted 26) 
+A033 planner  candidate 2904 ACCEPTED (accepted 27) 
+A034 planner  candidate 2721 ACCEPTED (accepted 28) 
+A035 planner  candidate 2760 ACCEPTED (accepted 29) 
+A036 planner  candidate 2841 ACCEPTED (accepted 30) 
+A037 planner  candidate 2880 ACCEPTED (accepted 31) 
+A038 planner  candidate 2865 REJECTED (accepted 31) conductivity is not finite
+A038 retry: attempt and budget limits allow it (retrying)
+A039 planner  candidate 2865 REJECTED (accepted 31) conductivity is not finite
+A039 no_retry: attempt limit per candidate reached (EXHAUSTED)
+A040 planner  candidate 2777 ACCEPTED (accepted 32) 
+status completed_budget: 40 attempts, 32 accepted, 3.44 s; history in results\phase4\verification\rerun\fault_injected\maxvar
+campaign beacon-s0-20261204T163719
+A001 initial  candidate 2717 ACCEPTED (accepted 1) 
+A002 initial  candidate 2785 ACCEPTED (accepted 2) 
+A003 initial  candidate 2738 ACCEPTED (accepted 3) 
+A004 initial  candidate 2710 FAILED (accepted 3) instrument failure: the virtual instrument returned no response
+A004 retry: attempt and budget limits allow it (retrying)
+A005 initial  candidate 2710 ACCEPTED (accepted 4) 
+A006 initial  candidate 2892 ACCEPTED (accepted 5) 
+A007 initial  candidate 2788 ACCEPTED (accepted 6) 
+A008 initial  candidate 2821 ACCEPTED (accepted 7) 
+A009 initial  candidate 2827 ACCEPTED (accepted 8) 
+A010 initial  candidate 2795 ACCEPTED (accepted 9) 
+A011 initial  candidate 2859 FAILED (accepted 9) instrument failure: the virtual instrument returned no response
+A011 retry: attempt and budget limits allow it (retrying)
+A012 initial  candidate 2859 ACCEPTED (accepted 10) 
+A013 planner  candidate 2894 ACCEPTED (accepted 11) 
+A014 planner  candidate 2753 ACCEPTED (accepted 12) 
+A015 planner  candidate 2893 ACCEPTED (accepted 13) 
+A016 planner  candidate 2723 ACCEPTED (accepted 14) 
+A017 planner  candidate 2774 ACCEPTED (accepted 15) 
+A018 planner  candidate 2808 ACCEPTED (accepted 16) 
+A019 planner  candidate 2889 ACCEPTED (accepted 17) 
+A020 planner  candidate 2777 REJECTED (accepted 17) viscosity is not positive
+A020 retry: attempt and budget limits allow it (retrying)
+A021 planner  candidate 2777 FAILED (accepted 17) instrument failure: the virtual instrument returned no response
+A021 no_retry: attempt limit per candidate reached (EXHAUSTED)
+A022 planner  candidate 2800 REJECTED (accepted 17) viscosity is not finite
+A022 retry: attempt and budget limits allow it (retrying)
+A023 planner  candidate 2800 REJECTED (accepted 17) conductivity is not finite
+A023 no_retry: attempt limit per candidate reached (EXHAUSTED)
+A024 planner  candidate 2728 ACCEPTED (accepted 18) 
+A025 planner  candidate 2890 ACCEPTED (accepted 19) 
+A026 planner  candidate 2736 ACCEPTED (accepted 20) 
+A027 planner  candidate 2748 ACCEPTED (accepted 21) 
+A028 planner  candidate 2872 ACCEPTED (accepted 22) 
+A029 planner  candidate 2741 ACCEPTED (accepted 23) 
+A030 planner  candidate 2783 ACCEPTED (accepted 24) 
+A031 planner  candidate 2725 ACCEPTED (accepted 25) 
+A032 planner  candidate 2850 ACCEPTED (accepted 26) 
+A033 planner  candidate 2912 ACCEPTED (accepted 27) 
+A034 planner  candidate 2848 ACCEPTED (accepted 28) 
+A035 planner  candidate 2880 ACCEPTED (accepted 29) 
+A036 planner  candidate 2873 ACCEPTED (accepted 30) 
+A037 planner  candidate 2730 ACCEPTED (accepted 31) 
+A038 planner  candidate 2899 REJECTED (accepted 31) conductivity is not finite
+A038 retry: attempt and budget limits allow it (retrying)
+A039 planner  candidate 2899 REJECTED (accepted 31) conductivity is not finite
+A039 no_retry: attempt limit per candidate reached (EXHAUSTED)
+A040 planner  candidate 2896 ACCEPTED (accepted 32) 
+status completed_budget: 40 attempts, 32 accepted, 5.28 s; history in results\phase4\verification\rerun\fault_injected\beacon
+PASS reference pool size: 1 checked, 0 failed
+PASS number of campaigns: 1 checked, 0 failed
+PASS campaign history is evaluable: 120 checked, 0 failed
+PASS one finish record with a known status: 120 checked, 0 failed
+PASS completed budget means 40 attempts: 120 checked, 0 failed
+PASS attempt budget respected: 120 checked, 0 failed
+PASS no reselection of an accepted candidate: 4800 checked, 0 failed
+PASS no selection of an exhausted candidate: 4800 checked, 0 failed
+PASS initial candidates follow the shared seeded list: 240 checked, 0 failed
+PASS no failures without fault injection: 60 checked, 0 failed
+PASS accepted observation equals the raw MD value: 4359 checked, 0 failed
+PASS analysis counts agree: 480 checked, 0 failed
+PASS independent trajectory: 360 checked, 0 failed
+PASS independent final reachability: 360 checked, 0 failed
+PASS independent AURC: 360 checked, 0 failed
+PASS independent accepted checkpoint: 360 checked, 0 failed
+PASS unsuccessful candidate retried at once: 345 checked, 0 failed
+PASS one scheduled fault per attempt: 60 checked, 0 failed
+PASS fault schedule matches the seeded rule: 2400 checked, 0 failed
+PASS injected fault leads to the defined state: 2400 checked, 0 failed
+PASS identical code, inputs and software across campaigns: 12 checked, 0 failed
+PASS benchmark ran from a clean tree: 120 checked, 0 failed
+PASS raw data unchanged: 1 checked, 0 failed
+PASS official BEACON clone unchanged: 1 checked, 0 failed
+PASS common initial candidates: 20 checked, 0 failed
+PASS common fault schedule: 20 checked, 0 failed
+PASS independent paired count: 84 checked, 0 failed
+PASS independent paired mean: 84 checked, 0 failed
+PASS independent bootstrap interval: 168 checked, 0 failed
+PASS repeated analysis is identical: 12 checked, 0 failed
+PASS single-campaign rerun gives identical decisions: 6 checked, 0 failed
+VERIFICATION PASSED

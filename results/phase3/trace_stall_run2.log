@@ -1,0 +1,26 @@
+C:\Users\user\anaconda3\envs\virtual_sdl\Lib\site-packages\torch\jit\_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+C:\Users\user\anaconda3\envs\virtual_sdl\Lib\site-packages\torch\jit\_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+== default: SUCCESS, CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH, iterations 9
+  1 loss 1.8497241825 raw_noise=1.87368 raw_constant=0.00451 raw_outputscale=-0.02926 raw_lengthscale=-0.05150
+  2 loss 1.6308617132 relative reduction 1.18e-01 raw_noise=0.40682 raw_constant=0.04973 raw_outputscale=-0.36445 raw_lengthscale=-0.60276
+  3 loss 1.6112095627 relative reduction 1.21e-02 raw_noise=0.20283 raw_constant=-0.02413 raw_outputscale=-0.14628 raw_lengthscale=-0.71287
+  4 loss 1.6047238266 relative reduction 4.03e-03 raw_noise=0.18241 raw_constant=-0.08505 raw_outputscale=0.12231 raw_lengthscale=-0.79553
+  5 loss 1.6043423753 relative reduction 2.38e-04 raw_noise=0.17790 raw_constant=-0.09292 raw_outputscale=0.19260 raw_lengthscale=-0.82492
+  6 loss 1.6043322154 relative reduction 6.33e-06 raw_noise=0.17731 raw_constant=-0.09395 raw_outputscale=0.20423 raw_lengthscale=-0.82959
+  7 loss 1.6043320399 relative reduction 1.09e-07 raw_noise=0.17723 raw_constant=-0.09408 raw_outputscale=0.20576 raw_lengthscale=-0.83020
+  8 loss 1.6043320358 relative reduction 2.57e-09 raw_noise=0.17722 raw_constant=-0.09410 raw_outputscale=0.20599 raw_lengthscale=-0.83029
+  9 loss 1.6043320357 relative reduction 3.86e-11 raw_noise=0.17722 raw_constant=-0.09410 raw_outputscale=0.20602 raw_lengthscale=-0.83031
+== strict: SUCCESS, CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH, iterations 11
+  1 loss 1.8497241825 raw_noise=1.87368 raw_constant=0.00451 raw_outputscale=-0.02926 raw_lengthscale=-0.05150
+  2 loss 1.6308617132 relative reduction 1.18e-01 raw_noise=0.40682 raw_constant=0.04973 raw_outputscale=-0.36445 raw_lengthscale=-0.60276
+  3 loss 1.6112095627 relative reduction 1.21e-02 raw_noise=0.20283 raw_constant=-0.02413 raw_outputscale=-0.14628 raw_lengthscale=-0.71287
+  4 loss 1.6047238266 relative reduction 4.03e-03 raw_noise=0.18241 raw_constant=-0.08505 raw_outputscale=0.12231 raw_lengthscale=-0.79553
+  5 loss 1.6043423753 relative reduction 2.38e-04 raw_noise=0.17790 raw_constant=-0.09292 raw_outputscale=0.19260 raw_lengthscale=-0.82492
+  6 loss 1.6043322154 relative reduction 6.33e-06 raw_noise=0.17731 raw_constant=-0.09395 raw_outputscale=0.20423 raw_lengthscale=-0.82959
+  7 loss 1.6043320399 relative reduction 1.09e-07 raw_noise=0.17723 raw_constant=-0.09408 raw_outputscale=0.20576 raw_lengthscale=-0.83020
+  8 loss 1.6043320358 relative reduction 2.57e-09 raw_noise=0.17722 raw_constant=-0.09410 raw_outputscale=0.20599 raw_lengthscale=-0.83029
+  9 loss 1.6043320357 relative reduction 3.86e-11 raw_noise=0.17722 raw_constant=-0.09410 raw_outputscale=0.20602 raw_lengthscale=-0.83031
+ 10 loss 1.6043320357 relative reduction 1.11e-12 raw_noise=0.17722 raw_constant=-0.09411 raw_outputscale=0.20603 raw_lengthscale=-0.83031
+ 11 loss 1.6043320357 relative reduction 1.27e-14 raw_noise=0.17722 raw_constant=-0.09411 raw_outputscale=0.20603 raw_lengthscale=-0.83031
