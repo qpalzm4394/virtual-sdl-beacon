@@ -4,6 +4,8 @@ A software-level virtual self-driving laboratory (SDL) for liquid electrolytes. 
 
 **Author:** Hyungjun Kim, who directed the project and is responsible for its scientific content and conclusions.
 
+**Repository:** https://github.com/qpalzm4394/virtual-sdl-beacon
+
 ## 1. Overview
 
 **Question.** SDLs need decision methods that learn which combinations of properties are attainable, not only which candidate is best, and software that keeps working when measurements fail. BEACON frames the first need as novelty search over an outcome ("behavior") space, scored by *reachability*, the fraction of outcome regions reached within a budget.
